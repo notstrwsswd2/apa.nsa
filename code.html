@@ -1,0 +1,1615 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teknologi Kesehatan Lingkungan — Bank Soal UAS (50 Soal Level Mahasiswa)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-deep': '#1B5E20',
+        'sage-green': '#2E7D32',
+        'water-blue': '#0288D1',
+        'water-tint': '#E0F7FA',
+        'hint-surface': '#FEF3C7',
+        'hint-border': '#F59E0B',
+        'hint-text': '#92400E',
+        'success-surface': '#DCFCE7',
+        'success-border': '#16A34A',
+        'success-text': '#14532D',
+        'error-surface': '#FEE2E2',
+        'error-border': '#DC2626',
+        'error-text': '#7F1D1D',
+        'light-primary': '#1B5E20',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8F5E9',
+        'light-on-primary-container': '#1B5E20',
+        'light-secondary': '#0288D1',
+        'light-on-secondary': '#1A1A1A',
+        'light-secondary-container': '#E0F7FA',
+        'light-on-secondary-container': '#004D6B',
+        'light-tertiary': '#B45309',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF3C7',
+        'light-on-tertiary-container': '#78350F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#91D78A',
+        'dark-on-primary': '#003909',
+        'dark-primary-container': '#1B5E20',
+        'dark-on-primary-container': '#90D689',
+        'dark-secondary': '#96CCFF',
+        'dark-on-secondary': '#003353',
+        'dark-secondary-container': '#2B97E1',
+        'dark-on-secondary-container': '#001A2E',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#7E4200',
+        'dark-on-tertiary-container': '#FFB579',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-on-surface': '#E0E3E5',
+        'dark-on-surface-variant': '#C0C9BB',
+        'dark-outline': '#8A9386',
+        'dark-outline-variant': '#41493E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'handwritten': ['"Patrick Hand"', 'sans-serif'],
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'handwritten-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'handwritten-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes envelopeWiggle {
+      0%, 100% { transform: rotate(0deg) translateY(0px); }
+      20% { transform: rotate(-2.2deg) translateY(-2px); }
+      40% { transform: rotate(2.2deg) translateY(-3px); }
+      60% { transform: rotate(-1.4deg) translateY(-1px); }
+      80% { transform: rotate(1.4deg) translateY(0px); }
+    }
+    .envelope-invite {
+      animation: envelopeWiggle 3s ease-in-out infinite;
+      transition: transform 220ms cubic-bezier(0.2, 0, 0, 1), opacity 220ms ease-out;
+    }
+    .envelope-invite:hover {
+      animation-play-state: paused;
+      transform: scale(1.06) translateY(-4px);
+    }
+    .envelope-opening {
+      opacity: 0;
+      transform: scale(1.12);
+    }
+    /* Sebelum dipilih: murni hitam & putih netral agar tidak membocorkan kunci */
+    #quiz-options-list [data-quiz-opt]:not(.is-answered),
+    #quiz-options-list [data-quiz-opt]:not(.is-answered) .opt-body,
+    #quiz-options-list [data-quiz-opt]:not(.is-answered) .opt-letter {
+      color: #0F172A !important;
+    }
+    #quiz-options-list [data-quiz-opt]:not(.is-answered) {
+      background-color: #FFFFFF !important;
+      border-color: #CBD5E1 !important;
+    }
+    #quiz-options-list [data-quiz-opt]:not(.is-answered):hover {
+      background-color: #F1F5F9 !important;
+      border-color: #0F172A !important;
+    }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <!-- LAYAR 1: LAYAR PEMBUKA AMPLOP INTERAKTIF -->
+  <section id="view-envelope" class="min-h-[1024px] bg-light-surface-container-lowest flex flex-col items-center justify-center px-page-margin py-gutter-xl text-center transition-all duration-surface-enter ease-surface-enter" aria-label="Layar Pembuka Amplop Interaktif" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="w-full mx-auto flex flex-col items-center gap-gutter-xl" style="max-width: 560px;">
+      <p class="font-handwritten text-handwritten-lg text-light-on-surface">
+        APANNT**
+      </p>
+      <button id="envelope-trigger" type="button" onclick="openEnvelope()" aria-label="Buka amplop pesan untuk mulai belajar" class="envelope-invite group cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-xl p-gutter-md">
+        <svg width="240" height="200" viewBox="0 0 240 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <ellipse cx="120" cy="184" rx="82" ry="8" fill="#F1F5F9"></ellipse>
+          <path d="M32 76L120 18L208 76V162C208 168.627 202.627 174 196 174H44C37.3726 174 32 168.627 32 162V76Z" fill="#E8F5E9" stroke="#1B5E20" stroke-width="3" stroke-linejoin="round"></path>
+          <rect x="56" y="40" width="128" height="96" rx="12" fill="#FFFFFF" stroke="#1B5E20" stroke-width="3"></rect>
+          <line x1="76" y1="64" x2="132" y2="64" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"></line>
+          <line x1="76" y1="78" x2="164" y2="78" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"></line>
+          <path d="M120 113C120 113 102 101.8 102 91.5C102 86.2 106.2 82 111.5 82C114.9 82 117.9 83.8 120 86.4C122.1 83.8 125.1 82 128.5 82C133.8 82 138 86.2 138 91.5C138 101.8 120 113 120 113Z" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5" stroke-linejoin="round"></path>
+          <path d="M196 34L198.5 40.5L205 43L198.5 45.5L196 52L193.5 45.5L187 43L193.5 40.5L196 34Z" fill="#F59E0B"></path>
+          <path d="M44 46L45.8 50.2L50 52L45.8 53.8L44 58L42.2 53.8L38 52L42.2 50.2L44 46Z" fill="#0288D1"></path>
+          <path d="M32 76L120 132L208 76V162C208 168.627 202.627 174 196 174H44C37.3726 174 32 168.627 32 162V76Z" fill="#E0F7FA" stroke="#1B5E20" stroke-width="3" stroke-linejoin="round"></path>
+          <path d="M36 170L98 118M204 170L142 118" stroke="#1B5E20" stroke-width="2.5" stroke-linecap="round"></path>
+        </svg>
+      </button>
+      <p class="font-handwritten text-handwritten-md text-light-on-surface-variant">
+        HEHEHEHE BECANDA, NIH BELAJAR JANGAN MALES (akuloh yang buat) (bilang thanks ney &lt;3)
+      </p>
+    </div>
+  </section>
+
+  <!-- LAYAR 2: BERANDA / LOBBY KUIS (50 SOAL) -->
+  <div id="view-lobby" hidden class="min-h-[1024px] flex flex-col justify-between px-page-margin py-gutter-xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <main class="w-full mx-auto flex flex-col gap-gutter-xl" style="max-width: 800px;">
+      <header class="flex flex-col items-start gap-gutter-md">
+        <div class="w-full flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span role="status" class="inline-flex items-center gap-gutter-xs bg-light-primary-container text-light-on-primary-container px-gutter-md py-gutter-xs rounded-full font-label">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">school</span>
+              <span class="text-label-md">Bank Soal Mahasiswa • 50 Pilihan Ganda</span>
+            </span>
+            <span role="status" class="inline-flex items-center gap-gutter-xs bg-water-tint text-light-on-secondary-container px-gutter-md py-gutter-xs rounded-full font-label">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">water_drop</span>
+              <span class="text-label-md">Persiapan Ujian • FKM USU</span>
+            </span>
+          </div>
+          <button type="button" onclick="openNotes()" class="inline-flex items-center gap-gutter-xs bg-hint-surface text-hint-text border border-hint-border hover:bg-light-tertiary-container px-gutter-md py-gutter-xs rounded-full font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">sticky_note_2</span>
+            <span class="text-label-md">Notes Tambahan</span>
+          </button>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-light-on-surface text-balance">
+            Latihan Ujian: Teknologi Kesehatan Lingkungan
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            50 soal analisis, hitungan, dan studi kasus setara ujian dosen FKM—panjang pilihan disetarakan, urutan soal &amp; opsi diacak otomatis tiap sesi!
+          </p>
+        </div>
+      </header>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+          <div class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-low">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container text-light-primary shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">quiz</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant">Total Soal</span>
+              <span id="lobby-count" class="font-title text-title-md text-light-on-surface tabular-nums">50 Pilihan Ganda</span>
+            </div>
+          </div>
+          <div class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-low">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-water-tint text-water-blue shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shuffle</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant">Sistem Acak</span>
+              <span class="font-title text-title-md text-light-on-surface">Soal &amp; Opsi A–D Acak</span>
+            </div>
+          </div>
+          <div class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-low">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-hint-surface text-hint-text shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant">Mode Pengerjaan</span>
+              <span id="lobby-mode" class="font-title text-title-md text-light-on-surface">Semua 50 Soal</span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <section class="flex flex-col gap-gutter-md" aria-labelledby="lobby-topic-heading">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 id="lobby-topic-heading" class="font-headline text-headline-md text-light-on-surface">
+              Kategori Materi (4 Topik Inti)
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Pilih &#34;Kerjakan Semua 50 Soal&#34; atau klik salah satu topik untuk latihan terfokus.
+            </p>
+          </div>
+          <button id="btn-all-50" type="button" onclick="selectLobbyTopic(&#39;all&#39;)" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm rounded-full font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">done_all</span>
+            <span class="text-label-lg">Kerjakan Semua 50 Soal</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <button type="button" onclick="selectLobbyTopic(&#39;pola-air&#39;)" data-lobby-topic="pola-air" class="text-left bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-secondary hover:bg-water-tint rounded-md p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm w-full">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-water-tint text-water-blue">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">faucet</span>
+              </span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-full tabular-nums">13 Soal</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">
+              1. Pola Pemakaian Air Domestik &amp; Akses Air Minum
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Studi kualitas air minum RT 2020, perhitungan kebutuhan air PU 1996, dan 13 faktor pemakaian air keluarga.
+            </p>
+          </button>
+          <button type="button" onclick="selectLobbyTopic(&#39;siklus-air&#39;)" data-lobby-topic="siklus-air" class="text-left bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-secondary hover:bg-water-tint rounded-md p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm w-full">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-water-tint text-water-blue">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">water</span>
+              </span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-full tabular-nums">12 Soal</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">
+              2. Siklus Hidrologi &amp; Fungsi Air dalam Kehidupan
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Sifat anomali &amp; polaritas air, neraca air tawar &amp; residence time, siklus hidrologi, dan parameter kualitas air.
+            </p>
+          </button>
+          <button type="button" onclick="selectLobbyTopic(&#39;limbah-3r&#39;)" data-lobby-topic="limbah-3r" class="text-left bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-secondary hover:bg-water-tint rounded-md p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm w-full">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">recycling</span>
+              </span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-full tabular-nums">13 Soal</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">
+              3. Pengolahan Limbah &amp; Sampah Domestik (Regulasi, TPS 3R/TPST, RDF)
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              KPI 2025 &amp; capaian 2024, Permen PU 03/2013, TPA Terjun &amp; Mebidang, perhitungan pellet RDF, dan uji co-firing PLN.
+            </p>
+          </button>
+          <button type="button" onclick="selectLobbyTopic(&#39;ttg-fe-mn&#39;)" data-lobby-topic="ttg-fe-mn" class="text-left bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-secondary hover:bg-water-tint rounded-md p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm w-full">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">filter_alt</span>
+              </span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-full tabular-nums">12 Soal</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">
+              4. Teknologi Tepat Guna (TTG) Penyaringan Fe &amp; Mn
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Stoikiometri oksidasi Fe²⁺/Mn²⁺, Permenkes 2/2023, jenis aerator, saringan pasir cepat vs lambat, dan perawatan.
+            </p>
+          </button>
+        </div>
+      </section>
+      <section class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-gutter-md bg-light-primary-container border border-light-primary rounded-lg p-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="lobby-selected-label" class="font-title text-title-md text-light-on-primary-container">
+            Paket Terpilih: Kerjakan Semua 50 Soal
+          </span>
+          <span class="font-body text-body-md text-light-on-primary-container">
+            Target lulus minimal skor 75! Urutan soal &amp; pilihan diacak setiap sesi.
+          </span>
+        </div>
+        <button type="button" onclick="startQuiz()" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-sage-green px-gutter-xl py-gutter-md rounded-md font-label shrink-0 transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">play_arrow</span>
+          <span class="text-label-lg">Mulai Latihan Sekarang</span>
+        </button>
+      </section>
+    </main>
+  </div>
+
+  <!-- LAYAR 3: HALAMAN PENGERJAAN KUIS -->
+  <div id="view-quiz" hidden class="min-h-[1024px] flex flex-col px-page-margin py-gutter-lg sm:py-gutter-xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="w-full mx-auto flex flex-col gap-gutter-lg" style="max-width: 800px;">
+      <header class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span id="quiz-progress-label" class="font-title text-title-md text-light-on-surface tabular-nums">
+              Soal 1 dari 50
+            </span>
+            <span role="status" class="inline-flex items-center gap-gutter-xs bg-water-tint text-light-on-secondary-container px-gutter-md py-gutter-xs rounded-full font-label">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">filter_alt</span>
+              <span id="quiz-topic-badge" class="text-label-md">Topik</span>
+            </span>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <label for="quiz-jump-select" class="sr-only">Lompat ke nomor soal</label>
+            <select id="quiz-jump-select" onchange="jumpToQuestion(this.value)" class="bg-light-surface-container-low border border-light-outline-variant rounded-md px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface focus:border-light-secondary focus:ring-0"></select>
+            <button type="button" onclick="backToLobby()" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container-low text-light-on-surface px-gutter-md py-gutter-xs rounded-md font-label transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_back</span>
+              <span class="text-label-md">Kembali ke Menu</span>
+            </button>
+          </div>
+        </div>
+        <div class="w-full h-2.5 bg-light-surface-container rounded-full overflow-hidden" role="progressbar" aria-valuemin="1" aria-valuemax="50" aria-valuenow="1" id="quiz-progress-wrap">
+          <div id="quiz-progress-fill" class="h-full bg-light-primary rounded-full transition-all duration-surface-enter ease-surface-enter" style="width: 2%;"></div>
+        </div>
+      </header>
+      <main class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg shadow-sm">
+        <div class="flex flex-col gap-gutter-md">
+          <h2 id="quiz-question-text" class="font-headline text-headline-md text-light-on-surface text-pretty"></h2>
+          <div>
+            <button type="button" onclick="toggleQuizHint()" class="inline-flex items-center justify-center gap-gutter-sm bg-hint-surface text-hint-text border border-hint-border hover:bg-light-tertiary-container px-gutter-md py-gutter-sm rounded-md font-label transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">lightbulb</span>
+              <span id="quiz-btn-hint-text" class="text-label-lg">Lihat Petunjuk (Hint)</span>
+            </button>
+          </div>
+          <div id="quiz-hint-box" role="alert" hidden class="bg-hint-surface border border-hint-border text-hint-text rounded-md p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">lightbulb</span>
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg">Petunjuk Belajar</span>
+              <p id="quiz-hint-text" class="font-body text-body-md"></p>
+            </div>
+          </div>
+        </div>
+        <div id="quiz-options-list" class="grid grid-cols-1 gap-gutter-md" role="radiogroup" aria-label="Pilihan Jawaban">
+          <button type="button" onclick="selectQuizOption(0)" data-quiz-opt="0" class="text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <span class="opt-letter w-9 h-9 rounded-sm bg-light-surface-container-low text-light-on-surface font-label text-label-lg flex items-center justify-center shrink-0">A</span>
+            <span class="opt-body flex-1 font-body text-body-lg text-light-on-surface"></span>
+            <span class="opt-icon material-symbols-outlined text-title-lg hidden" aria-hidden="true"></span>
+          </button>
+          <button type="button" onclick="selectQuizOption(1)" data-quiz-opt="1" class="text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <span class="opt-letter w-9 h-9 rounded-sm bg-light-surface-container-low text-light-on-surface font-label text-label-lg flex items-center justify-center shrink-0">B</span>
+            <span class="opt-body flex-1 font-body text-body-lg text-light-on-surface"></span>
+            <span class="opt-icon material-symbols-outlined text-title-lg hidden" aria-hidden="true"></span>
+          </button>
+          <button type="button" onclick="selectQuizOption(2)" data-quiz-opt="2" class="text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <span class="opt-letter w-9 h-9 rounded-sm bg-light-surface-container-low text-light-on-surface font-label text-label-lg flex items-center justify-center shrink-0">C</span>
+            <span class="opt-body flex-1 font-body text-body-lg text-light-on-surface"></span>
+            <span class="opt-icon material-symbols-outlined text-title-lg hidden" aria-hidden="true"></span>
+          </button>
+          <button type="button" onclick="selectQuizOption(3)" data-quiz-opt="3" class="text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <span class="opt-letter w-9 h-9 rounded-sm bg-light-surface-container-low text-light-on-surface font-label text-label-lg flex items-center justify-center shrink-0">D</span>
+            <span class="opt-body flex-1 font-body text-body-lg text-light-on-surface"></span>
+            <span class="opt-icon material-symbols-outlined text-title-lg hidden" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div id="quiz-explanation-box" role="alert" hidden class="bg-water-tint border border-light-secondary text-light-on-secondary-container rounded-md p-gutter-md sm:p-gutter-lg flex items-start gap-gutter-md">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">menu_book</span>
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-lg">Pembahasan Materi</span>
+              <span id="quiz-feedback-pill" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-success-surface text-success-text">Jawaban Benar</span>
+            </div>
+            <p id="quiz-explanation-text" class="font-body text-body-md"></p>
+          </div>
+        </div>
+        <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+          <button id="quiz-btn-prev" type="button" onclick="prevQuizQuestion()" class="inline-flex items-center justify-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container-low disabled:opacity-40 text-light-on-surface px-gutter-md py-gutter-sm rounded-md font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+            <span class="text-label-lg">Sebelumnya</span>
+          </button>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button id="quiz-btn-skip" type="button" onclick="skipQuizQuestion()" class="inline-flex items-center justify-center gap-gutter-xs bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-sm rounded-md font-label transition-colors duration-state-change ease-state-change">
+              <span class="text-label-lg">Lewati</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">skip_next</span>
+            </button>
+            <button id="quiz-btn-next" type="button" onclick="nextOrFinishQuiz()" class="inline-flex items-center justify-center gap-gutter-xs bg-light-primary hover:bg-sage-green text-light-on-primary px-gutter-lg py-gutter-sm rounded-md font-label transition-colors duration-state-change ease-state-change">
+              <span id="quiz-btn-next-text" class="text-label-lg">Soal Berikutnya</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- LAYAR 4: HALAMAN HASIL & EVALUASI -->
+  <div id="view-result" hidden class="min-h-[1024px] flex flex-col px-page-margin py-gutter-lg sm:py-gutter-xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="w-full mx-auto flex flex-col gap-gutter-xl" style="max-width: 800px;">
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg shadow-sm">
+        <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="inline-flex items-center gap-gutter-xs bg-light-primary-container text-light-on-primary-container px-gutter-md py-gutter-xs rounded-full font-label w-fit">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">verified</span>
+              <span class="text-label-md">Rekapitulasi Latihan Ujian</span>
+            </span>
+            <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-light-on-surface">
+              Hasil Evaluasi Belajar
+            </h1>
+            <p id="result-encouragement" class="font-handwritten text-handwritten-lg text-light-on-surface mt-gutter-xs"></p>
+          </div>
+          <div class="bg-light-primary-container border border-light-primary rounded-lg px-gutter-lg py-gutter-md text-right">
+            <div class="font-label text-label-md text-light-on-primary-container">Skor Akhir</div>
+            <div id="result-score-big" class="font-display text-headline-lg text-light-primary tabular-nums">0/100</div>
+            <div id="result-correct-ratio" class="font-mono text-mono-md text-light-on-primary-container tabular-nums">0 dari 0 Benar</div>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+          <button type="button" onclick="retryAllQuestions()" class="inline-flex items-center gap-gutter-sm bg-light-primary hover:bg-sage-green text-light-on-primary px-gutter-lg py-gutter-md rounded-md font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">replay</span>
+            <span class="text-label-lg">Ulangi Semua Soal</span>
+          </button>
+          <button id="btn-retry-wrong" type="button" onclick="retryWrongQuestions()" class="inline-flex items-center gap-gutter-sm bg-hint-surface hover:bg-light-tertiary-container text-hint-text border border-hint-border px-gutter-lg py-gutter-md rounded-md font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">error_outline</span>
+            <span id="btn-retry-wrong-text" class="text-label-lg">Ulangi Hanya Soal yang Salah</span>
+          </button>
+          <button type="button" onclick="backToLobby()" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container-low text-light-on-surface px-gutter-md py-gutter-md rounded-md font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+            <span class="text-label-lg">Kembali ke Menu</span>
+          </button>
+          <button type="button" onclick="openNotes()" class="inline-flex items-center gap-gutter-xs bg-hint-surface border border-hint-border hover:bg-light-tertiary-container text-hint-text px-gutter-md py-gutter-md rounded-md font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">sticky_note_2</span>
+            <span class="text-label-lg">Notes Tambahan</span>
+          </button>
+        </div>
+      </section>
+      <!-- Breakdown Per Kategori Materi -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-light-on-surface">
+          Breakdown Performa Per Kategori Materi
+        </h2>
+        <div id="result-topic-breakdown" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md"></div>
+      </section>
+      <!-- Daftar Tinjauan Seluruh Soal -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-light-on-surface">
+          Tinjauan Pembahasan Seluruh Soal
+        </h2>
+        <div id="result-review-list" class="flex flex-col gap-gutter-md"></div>
+      </section>
+    </div>
+  </div>
+
+  <!-- LAYAR 5: HALAMAN NOTES TAMBAHAN -->
+  <div id="view-notes" hidden class="min-h-[1024px] flex flex-col justify-center px-page-margin py-gutter-xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <main class="w-full mx-auto flex flex-col gap-gutter-lg" style="max-width: 800px;">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <span role="status" class="inline-flex items-center gap-gutter-xs bg-hint-surface text-hint-text border border-hint-border px-gutter-md py-gutter-xs rounded-full font-label">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">sticky_note_2</span>
+          <span class="text-label-md">Notes Tambahan</span>
+        </span>
+        <button type="button" onclick="backToLobby()" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container-low text-light-on-surface px-gutter-md py-gutter-xs rounded-md font-label transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_back</span>
+          <span class="text-label-md">Kembali ke Menu</span>
+        </button>
+      </div>
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg shadow-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-hint-surface text-hint-text shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit_note</span>
+          </span>
+          <div class="flex flex-col">
+            <h1 class="font-headline text-headline-md text-light-on-surface">Catatan dari Pembuat Kuis</h1>
+            <span class="font-body text-body-md text-light-on-surface-variant">Pesan singkat buat yang lagi belajar TKL</span>
+          </div>
+        </div>
+        <div class="bg-hint-surface border border-hint-border rounded-lg p-gutter-lg sm:p-gutter-xl">
+          <p class="font-handwritten text-handwritten-lg text-light-on-surface text-pretty">
+            duh soalnya gampang gampang kali ya. maklum ya yang buat AI. HAAAAAAA ga kerjaan ku deh buat 50 soal. huft. kau bener berapa? kalo salah banyak sih aku malu yh 🤭🤭. HNG. gila aku keren banget loh ya 😹😹✌️✌️✌️. smgt bljrny. sht sll. sks.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <button type="button" onclick="backToLobby()" class="inline-flex items-center gap-gutter-xs bg-light-primary hover:bg-sage-green text-light-on-primary px-gutter-lg py-gutter-sm rounded-md font-label transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+            <span class="text-label-lg">Kembali ke Menu</span>
+          </button>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <script>
+    const TOPIC_META = {
+      'pola-air': {
+        code: 'pola-air',
+        title: '1. Pola Pemakaian Air Domestik & Akses Air Minum'
+      },
+      'siklus-air': {
+        code: 'siklus-air',
+        title: '2. Siklus Hidrologi & Fungsi Air dalam Kehidupan'
+      },
+      'limbah-3r': {
+        code: 'limbah-3r',
+        title: '3. Pengolahan Limbah & Sampah Domestik (Regulasi, TPS 3R/TPST, RDF)'
+      },
+      'ttg-fe-mn': {
+        code: 'ttg-fe-mn',
+        title: '4. Teknologi Tepat Guna (TTG) Penyaringan Fe & Mn'
+      }
+    };
+    // 50 SOAL LEVEL MAHASISWA (ANALISIS, KASUS, PERHITUNGAN, PENGECOH SEIMBANG)
+    const QUESTION_BANK = [
+      // ==================== TOPIK 1: POLA PEMAKAIAN AIR DOMESTIK & AKSES AIR MINUM (13 SOAL) ====================
+      {
+        id: 1,
+        topic: 'pola-air',
+        question: 'Dalam Studi Kualitas Air Minum Rumah Tangga (2020), terjadi kesenjangan tajam antara indikator akses air minum layak nasional (93,0%) dan akses air minum aman nasional (11,9%). Faktor utama yang menyebabkan penurunan drastis angka capaian dari layak menjadi aman adalah...',
+        options: [
+          'Penilaian akses layak hanya melihat jenis sarana fisik terlindungi, sedangkan akses aman mensyaratkan pengujian kualitas E. coli, TDS, pH, nitrat, dan nitrit hingga titik konsumsi',
+          'Penilaian akses layak hanya menghitung sambungan perpipaan perkotaan, sedangkan akses aman memasukkan seluruh rumah tangga yang memakai air permukaan tanpa pengolahan',
+          'Indikator akses aman melarang penggunaan sumur bor terlindungi dan hanya mengakui air minum kemasan bermerek sebagai sumber air bebas kontaminasi mikrobiologis',
+          'Seluruh rumah tangga di wilayah perdesaan belum memiliki sarana sanitasi dasar sehingga otomatis dikeluarkan dari perhitungan akses air minum aman nasional'
+        ],
+        answerIndex: 0,
+        hint: 'Bandingkan definisi sarana "layak" (aspek fisik sumber) dengan kriteria pengujian laboratorium pada indikator "aman" di slide Pokja PPAS.',
+        explanation: 'Akses layak (93,0%) menilai ketersediaan sarana fisik terlindungi, sedangkan ketika diuji kualitasnya terhadap kontaminasi E. coli saja turun menjadi 18,1% aman, dan ketika dilengkapi parameter kimia (TDS, pH, nitrat, nitrit) turun lagi menjadi 11,9%.'
+      },
+      {
+        id: 2,
+        topic: 'pola-air',
+        question: 'Berdasarkan data Studi Kualitas Air Minum Rumah Tangga (2020), selisih persentase rumah tangga dengan akses air minum aman (kriteria lengkap E. coli, TDS, pH, nitrat, dan nitrit) antara wilayah perkotaan dan perdesaan adalah...',
+        options: [
+          '6,8 poin persentase (Perkotaan 15,1% dibandingkan Perdesaan 8,3%)',
+          '6,9 poin persentase (Perkotaan 21,3% dibandingkan Perdesaan 14,4%)',
+          '10,5 poin persentase (Perkotaan 97,6% dibandingkan Perdesaan 87,1%)',
+          '3,2 poin persentase (Perkotaan 88,1% dibandingkan Perdesaan 84,9%)'
+        ],
+        answerIndex: 0,
+        hint: 'Hati-hati membedakan grafik "dinilai dari E. coli saja" dengan grafik "dinilai dari E. coli, TDS, pH, Nitrat, dan Nitrit".',
+        explanation: 'Pada indikator akses air minum aman yang dinilai dari E. coli, TDS, pH, nitrat, dan nitrit: Perkotaan = 15,1% dan Perdesaan = 8,3%, sehingga selisihnya 6,8 poin persentase (sedangkan 21,3% vs 14,4% adalah kriteria E. coli saja).'
+      },
+      {
+        id: 3,
+        topic: 'pola-air',
+        question: 'Sebuah survei sanitasi menemukan bahwa 76,0% sumur gali terlindungi dan 70,9% mata air terlindungi tetap positif terkontaminasi bakteri E. coli, meskipun keduanya dikategorikan sebagai Sarana Air Minum (SAM) layak. Implikasi kesehatan lingkungan yang paling tepat dari temuan tersebut adalah...',
+        options: [
+          'Klasifikasi fisik SAM layak tidak menjamin air bebas dari kontaminasi tinja, sehingga intervensi pengolahan air tingkat rumah tangga tetap mutlak diperlukan sebelum dikonsumsi',
+          'Sumur gali tidak terlindungi (82,0% tercemar) memiliki risiko mikrobiologis yang sama rendahnya dengan perpipaan/ladeng (62,6% tercemar) sehingga tidak perlu diprioritaskan',
+          'Air isi ulang (66,7% tercemar) terbukti bebas dari kontaminasi bakteri koliform karena telah melalui proses filtrasi membran sebelum didistribusikan ke konsumen',
+          'Terminal air (90,3% tercemar) dikelompokkan sebagai SAM tidak layak karena tingkat pencemarannya hampir menyamai air permukaan yang mencapai 91,6%'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan kategori warna pada infografis Pokja PPAS: sumur gali terlindungi, mata air terlindungi, dan terminal air masuk kelompok SAM layak, namun tingkat cemar E. coli-nya tinggi.',
+        explanation: 'Meski berstatus SAM layak secara fisik, tingkat kontaminasi E. coli pada sumur gali terlindungi (76,0%), mata air terlindungi (70,9%), bahkan terminal air (90,3%) tetap sangat tinggi sehingga pengolahan air minum aman (rebus/filter) wajib dilakukan.'
+      },
+      {
+        id: 4,
+        topic: 'pola-air',
+        question: 'Sebuah kota kecil dengan jumlah penduduk 40.000 jiwa merencanakan sistem penyediaan air bersih domestik berdasarkan Kriteria Perencanaan Ditjen Cipta Karya PU (1996). Berapakah rentang total kebutuhan air domestik harian untuk seluruh penduduk kota tersebut?',
+        options: [
+          '3.200 m³/hari hingga 4.800 m³/hari',
+          '3.600 m³/hari hingga 4.800 m³/hari',
+          '2.400 m³/hari hingga 3.200 m³/hari',
+          '4.800 m³/hari hingga 6.000 m³/hari'
+        ],
+        answerIndex: 0,
+        hint: 'Standar Kategori IV (Kota Kecil) adalah 80–120 L/orang/hari. Kalikan dengan 40.000 jiwa lalu konversi liter ke m³ (bagi 1.000).',
+        explanation: 'Kategori IV (Kota Kecil) = 80–120 L/orang/hari. Untuk 40.000 jiwa: batas bawah = 40.000 × 80 = 3.200.000 L/hari (3.200 m³/hari); batas atas = 40.000 × 120 = 4.800.000 L/hari (4.800 m³/hari).'
+      },
+      {
+        id: 5,
+        topic: 'pola-air',
+        question: 'Berdasarkan Kriteria Perencanaan Ditjen Cipta Karya PU (1996), perbedaan batas bawah standar kebutuhan air domestik antara Kategori III (Kota Sedang) dan Kategori IV (Kota Kecil) terletak pada...',
+        options: [
+          'Batas bawah Kota Sedang adalah 90 L/orang/hari sedangkan Kota Kecil 80 L/orang/hari, dengan batas atas keduanya sama-sama 120 L/orang/hari',
+          'Batas bawah Kota Sedang adalah 120 L/orang/hari sedangkan Kota Kecil 90 L/orang/hari, dengan selisih batas atas sebesar 30 L/orang/hari',
+          'Batas bawah Kota Sedang adalah 80 L/orang/hari sedangkan Kota Kecil 60 L/orang/hari, dengan batas atas keduanya sama-sama 100 L/orang/hari',
+          'Batas bawah Kota Sedang adalah 100 L/orang/hari sedangkan Kota Kecil 80 L/orang/hari, dengan batas atas Kota Sedang mencapai 150 L/orang/hari'
+        ],
+        answerIndex: 0,
+        hint: 'Cek angka persis pada Kategori III dan Kategori IV di slide Kriteria Perencanaan Ditjen Cipta Karya PU 1996.',
+        explanation: 'Kategori III (Kota Sedang) = 90–120 L/orang/hari dan Kategori IV (Kota Kecil) = 80–120 L/orang/hari; keduanya memiliki batas atas yang sama (120 L/org/hr) namun berbeda di batas bawah.'
+      },
+      {
+        id: 6,
+        topic: 'pola-air',
+        question: 'Dalam kajian faktor yang memengaruhi pemakaian air keluarga, terdapat paradoks pada variabel "jumlah anggota keluarga" antara pendekatan matematis dan hasil survei empiris. Pernyataan manakah yang menjelaskan perbedaan kedua pendekatan tersebut secara tepat?',
+        options: [
+          'Secara matematis kebutuhan air meningkat seiring bertambahnya pengguna, tetapi hasil survei melaporkan semakin banyak anggota keluarga maka pemakaian air dalam keluarga justru semakin sedikit',
+          'Secara matematis kebutuhan air berbanding terbalik dengan jumlah pengguna, sedangkan hasil survei menunjukkan keluarga besar selalu mengonsumsi air per kapita dua kali lipat lebih tinggi',
+          'Secara matematis kebutuhan air bersifat konstan untuk semua ukuran keluarga, sedangkan hasil survei membuktikan hanya sistem perpipaan yang menaikkan konsumsi pada keluarga besar',
+          'Baik perhitungan matematis maupun hasil survei sama-sama menunjukkan bahwa penambahan satu anggota keluarga menurunkan total pemakaian air domestik hingga separuhnya'
+        ],
+        answerIndex: 0,
+        hint: 'Ingat dua poin kontras pada slide "ad 1. JUMLAH ANGGOTA KELUARGA".',
+        explanation: 'Materi secara eksplisit membedakan dua hal: secara matematis kebutuhan air bersih meningkat seiring bertambahnya pengguna, namun hasil survei melaporkan bahwa semakin banyak anggota keluarga maka pemakaian air dalam keluarga semakin sedikit.'
+      },
+      {
+        id: 7,
+        topic: 'pola-air',
+        question: 'Keluarga A menggunakan sambungan perpipaan langsung di dalam rumah, sedangkan Keluarga B mengambil air dari mata air berjarak 400 meter menggunakan jerigen 10 liter. Jika dianalisis berdasarkan variabel jarak, ukuran wadah, dan tenaga dalam materi, kesimpulan yang paling tepat adalah...',
+        options: [
+          'Pemakaian air Keluarga B jauh lebih sedikit karena jarak yang jauh, ukuran wadah pengangkut yang kecil, serta kebutuhan tenaga besar untuk mengangkut air',
+          'Pemakaian air Keluarga B lebih tinggi daripada Keluarga A karena frekuensi pengambilan air dari mata air dilakukan berulang kali sepanjang hari tanpa pembatasan biaya',
+          'Pemakaian air kedua keluarga akan sama besar selama keduanya memiliki tingkat pendidikan kepala keluarga dan struktur tipe rumah yang setara',
+          'Tenaga yang dibutuhkan pada sumber mata air lebih kecil dibandingkan menimba air sumur sehingga konsumsi air Keluarga B tetap tinggi pada musim panas'
+        ],
+        answerIndex: 0,
+        hint: 'Gabungkan pengaruh faktor jarak ke sumber air (ad 4), ukuran tempat pengangkut (ad 9), dan tenaga yang dibutuhkan (ad 10).',
+        explanation: 'Air keran/perpipaan memiliki jarak terdekat dan membutuhkan tenaga paling sedikit sehingga meningkatkan pemakaian air. Sebaliknya, mata air berjarak jauh, memakai wadah kecil, dan butuh tenaga besar sehingga pemakaian air menjadi sedikit.'
+      },
+      {
+        id: 8,
+        topic: 'pola-air',
+        question: 'Dua keluarga yang tinggal di desa yang sama memiliki jumlah anggota keluarga dan akses sumber air yang identik, tetapi Keluarga X mencatat volume pemakaian air domestik di rumah jauh lebih rendah daripada Keluarga Y. Berdasarkan faktor tempat mencuci pakaian (ad 12) dan penggunaan (ad 11), penyebab yang paling logis adalah...',
+        options: [
+          'Keluarga X mencuci pakaian dan mandi di sungai/danau di luar rumah serta membatasi pemakaian di rumah hanya untuk kebutuhan minimal seperti minum dan masak',
+          'Keluarga X memiliki kolam renang kecil dan halaman luas yang disiram setiap sore menggunakan air tanah tanpa meteran perpipaan',
+          'Keluarga X menganut adat istiadat yang mewajibkan pembersihan diri berulang kali di dalam rumah selain mandi rutin dua kali sehari',
+          'Keluarga X memiliki tingkat pengetahuan kesehatan lingkungan yang tinggi sehingga memperbanyak frekuensi pencucian alat makan di rumah'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan bahwa pemakaian air keluarga yang dihitung adalah pemakaian untuk keperluan di rumah/domestik.',
+        explanation: 'Jumlah pemakaian air keluarga yang dihitung adalah penggunaan untuk keperluan di rumah/domestik. Bila keluarga mencuci pakaian atau mandi di luar rumah (sungai/danau) dan penggunaannya terbatas, maka pemakaian air domestik tercatat sedikit.'
+      },
+      {
+        id: 9,
+        topic: 'pola-air',
+        question: 'Dalam analisis determinan sosial-ekonomi pemakaian air rumah tangga, variabel manakah berikut ini yang sama-sama berkorelasi POSITIF (meningkatkan) volume pemakaian air bersih di dalam keluarga?',
+        options: [
+          'Penggunaan sistem perpipaan, musim panas, tingkat pendidikan tinggi, tipe rumah modern/kompleks, dan kewajiban ibadah seperti berwudhu minimal 5 kali/hari',
+          'Biaya perolehan air yang tinggi, musim hujan, wadah pengangkut berukuran kecil, serta aktivitas mencuci pakaian di aliran sungai terdekat',
+          'Jarak sumber mata air yang jauh, tenaga pengambilan air yang besar, jumlah anggota keluarga yang sangat banyak, dan suku pedalaman',
+          'Penggunaan air yang terbatas pada kebutuhan pokok, tingkat pendidikan rendah, biaya retribusi tinggi, dan ketiadaan jaringan perpipaan'
+        ],
+        answerIndex: 0,
+        hint: 'Kelompokkan mana saja dari 13 faktor yang arahnya "meningkatkan" pemakaian air vs "menurunkan/sedikit".',
+        explanation: 'Faktor yang meningkatkan pemakaian air dalam materi: sistem perpipaan, musim panas, jarak dekat, pendidikan tinggi, tipe rumah kompleks/modern (kolam renang/taman), dan agama/adat (mis. berwudhu minimal 5 kali/hari).'
+      },
+      {
+        id: 10,
+        topic: 'pola-air',
+        question: 'Mengapa variabel "tingkat pendidikan keluarga" dan "tipe rumah" sama-sama dapat mendorong peningkatan konsumsi air bersih domestik, namun melalui mekanisme yang berbeda?',
+        options: [
+          'Tingkat pendidikan meningkatkan kesadaran akan pentingnya air bagi kesehatan, sedangkan tipe rumah kompleks/modern meningkatkan kebutuhan fisik akibat fasilitas tambahan seperti taman luas atau kolam renang',
+          'Tingkat pendidikan menaikkan daya beli untuk membayar tarif air mahal, sedangkan tipe rumah modern mengurangi kebocoran jaringan pipa distribusi di dalam rumah',
+          'Tingkat pendidikan mendorong kebiasaan mandi di luar rumah demi kebersihan lingkungan, sedangkan tipe rumah modern membatasi penggunaan air hanya untuk minum dan memasak',
+          'Tingkat pendidikan menurunkan frekuensi pemakaian air pada musim hujan, sedangkan tipe rumah modern mewajibkan penghuninya membuat sumur gali terlindungi'
+        ],
+        answerIndex: 0,
+        hint: 'Bandingkan penjelasan pada slide "ad 5 TINGKAT PENDIDIKAN KELUARGA" dan "ad 6. TIPE RUMAH".',
+        explanation: 'Pendidikan tinggi meningkatkan pengetahuan masyarakat tentang pentingnya air untuk kesehatan (perilaku higiene), sedangkan tipe rumah modern/kompleks menambah aktivitas fisik pemeliharaan rumah seperti kolam renang dan taman luas.'
+      },
+      {
+        id: 11,
+        topic: 'pola-air',
+        question: 'Seorang peneliti kesehatan lingkungan membandingkan dua komunitas: Komunitas I tinggal di kawasan perkotaan dengan jaringan PDAM bertarif progresif tinggi, sedangkan Komunitas II tinggal di permukiman pedalaman yang masih memegang pola hidup tradisional. Berdasarkan materi, faktor penghambat utama konsumsi air pada masing-masing komunitas adalah...',
+        options: [
+          'Komunitas I dihambat oleh tingginya biaya memperoleh air sehingga cenderung berhemat, sedangkan Komunitas II dipengaruhi faktor suku pedalaman serta keterbatasan akses/tenaga pengambilan air',
+          'Komunitas I dihambat oleh jauhnya jarak sumber mata air, sedangkan Komunitas II dihambat oleh tingginya tarif retribusi air perpipaan rumah tangga',
+          'Komunitas I dihambat oleh rendahnya tingkat pendidikan kesehatan, sedangkan Komunitas II dihambat oleh kompleksitas tipe rumah modern yang membutuhkan banyak air',
+          'Kedua komunitas sama-sama mengalami penurunan konsumsi air semata-mata karena faktor perubahan musim panas ke musim hujan'
+        ],
+        answerIndex: 0,
+        hint: 'Cocokkan kondisi Komunitas I dengan faktor biaya (ad 5) dan Komunitas II dengan faktor suku (ad 7/8).',
+        explanation: 'Biaya tinggi untuk memperoleh air mendorong penghematan di dalam keluarga (Komunitas I), sementara pada suku yang masih terbelakang/pedalaman hasil survei melaporkan pemakaian air bersih yang sedikit (Komunitas II).'
+      },
+      {
+        id: 12,
+        topic: 'pola-air',
+        question: 'Dalam perencanaan penyediaan air bersih di wilayah permukiman yang mayoritas penduduknya beragama Islam, perencana perlu mengantisipasi peningkatan kebutuhan air domestik di luar keperluan mandi dan mencuci karena...',
+        options: [
+          'Terdapat kewajiban membersihkan diri selain mandi, yaitu berwudhu minimal 5 kali sehari yang secara konsisten meningkatkan pemakaian air bersih harian keluarga',
+          'Pemakaian air untuk keperluan rumah tangga menjadi tidak terhitung apabila seluruh warga melakukan aktivitas bersuci di fasilitas umum di luar permukiman',
+          'Kewajiban bersuci hanya berdampak pada peningkatan kebutuhan air di kota metropolitan (>150 L/org/hr) dan tidak memengaruhi standar kebutuhan air di perdesaan',
+          'Wadah penampungan air untuk berwudhu harus berukuran kecil sehingga membatasi total volume air bersih yang digunakan oleh setiap anggota keluarga'
+        ],
+        answerIndex: 0,
+        hint: 'Lihat pembahasan faktor ke-13 (Agama/Adat Istiadat) di akhir slide PPT Pola Pemakaian Air.',
+        explanation: 'Faktor agama/adat istiadat menjelaskan bahwa kewajiban membersihkan diri selain mandi—contohnya berwudhu minimal 5 kali/hari dalam agama Islam—meningkatkan pemakaian air bersih dalam keluarga.'
+      },
+      {
+        id: 13,
+        topic: 'pola-air',
+        question: 'Jika dilihat dari persentase pencemaran E. coli pada kelompok Sarana Air Minum (SAM) TIDAK layak dalam infografis Pokja PPAS (2020), manakah urutan tingkat pencemaran dari yang paling rendah ke yang paling tinggi?',
+        options: [
+          'Sumur gali tidak terlindungi (82,0%) < Mata air tidak terlindungi (82,6%) < Air permukaan (91,6%)',
+          'Mata air tidak terlindungi (82,6%) < Sumur gali tidak terlindungi (82,0%) < Terminal air (90,3%)',
+          'Penampung air hujan (67,9%) < Sumur gali tidak terlindungi (82,0%) < Air permukaan (91,6%)',
+          'Air isi ulang (66,7%) < Eceran yang dibeli (67,3%) < Sumur gali tidak terlindungi (82,0%)'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan bagian bawah garis pemisah (kelompok SAM tidak layak) pada infografis Pokja PPAS.',
+        explanation: 'Di bawah garis pemisah (SAM tidak layak) hanya terdapat tiga jenis sumber: sumur gali tidak terlindungi (82,0%), mata air tidak terlindungi (82,6%), dan air permukaan (91,6%).'
+      },
+      // ==================== TOPIK 2: SIKLUS HIDROLOGI & FUNGSI AIR DALAM KEHIDUPAN (12 SOAL) ====================
+      {
+        id: 14,
+        topic: 'siklus-air',
+        question: 'Meskipun 71% permukaan Bumi tertutup air, manusia tetap berisiko mengalami krisis air bersih karena...',
+        options: [
+          'Sebagian besar berupa air laut asin, sedangkan dari ±2,5% total air tawar di Bumi sekitar ±69% tersimpan beku di es/gletser dan hanya ±1% berada di danau, sungai, serta atmosfer yang mudah diakses',
+          'Sebagian besar air tawar (±69%) berada di atmosfer dengan waktu tinggal hanya 9 hari sehingga langsung menguap kembali ke luar angkasa sebelum dapat dimanfaatkan',
+          'Air tanah mencakup ±69% dari seluruh volume air di lautan, namun seluruhnya memiliki tingkat kesadahan dan kadar logam berat di atas baku mutu air minum',
+          'Proses kondensasi dan presipitasi hanya terjadi di wilayah kutub sehingga siklus air sedang tidak pernah menjangkau kawasan daratan berpenduduk padat'
+        ],
+        answerIndex: 0,
+        hint: 'Gabungkan angka dari slide "Pentingnya Air bagi Kehidupan" dan slide "Distribusi Air di Bumi".',
+        explanation: 'Dari total air di Bumi, hanya ±2,5% berupa air tawar. Dari air tawar tersebut, ±69% beku di es/gletser, ±30% di air tanah, dan hanya ±1% yang berada di danau, sungai, dan atmosfer sehingga paling mudah diakses.'
+      },
+      {
+        id: 15,
+        topic: 'siklus-air',
+        question: 'Pada musim dingin di danau wilayah beriklim sedang, lapisan permukaan air membeku menjadi es sementara organisme akuatik di dasar danau tetap bertahan hidup. Fenomena ekologis ini terjadi akibat dua sifat unik air yang bekerja bersamaan, yaitu...',
+        options: [
+          'Es lebih ringan sehingga mengapung menyekat permukaan air, serta kalor jenis air yang tinggi sebagai penyimpan panas menjaga suhu air di bawahnya tetap stabil',
+          'Pelarut universal yang melarutkan oksigen secara tak terbatas pada suhu beku, disertai gaya adhesi yang menarik panas dari dasar tanah ke permukaan es',
+          'Kohesi antarmolekul air yang menghentikan seluruh proses konveksi panas, diikuti penguapan cepat di bawah lapisan es yang menaikkan suhu dasar danau',
+          'Penurunan polaritas molekul air saat suhu mencapai 0°C sehingga es tenggelam ke dasar dan mendorong air hangat naik ke lapisan permukaan danau'
+        ],
+        answerIndex: 0,
+        hint: 'Hubungkan sifat unik air nomor 2 (penyimpan panas / kalor jenis tinggi) dan nomor 4 (es lebih ringan).',
+        explanation: 'Es memiliki massa jenis lebih ringan daripada air cair sehingga mengapung di permukaan dan melindungi kehidupan di bawahnya, sementara sifat penyimpan panas (kalor jenis tinggi) menjaga stabilitas suhu perairan.'
+      },
+      {
+        id: 16,
+        topic: 'siklus-air',
+        question: 'Dalam mekanisme transportasi air pada tumbuhan tingkat tinggi, air dapat bergerak naik dari akar menuju tajuk daun melawan gaya gravitasi serta akhirnya dilepaskan kembali ke atmosfer. Rangkaian sifat fisik dan proses siklus air yang mendasari fenomena ini adalah...',
+        options: [
+          'Gaya kohesi dan adhesi molekul air di dalam pembuluh batang yang dilanjutkan dengan proses transpirasi melalui daun',
+          'Sifat pelarut universal pada permukaan daun yang diikuti oleh proses intersepsi dan perkolasi ke lapisan batuan dalam',
+          'Kalor jenis air yang rendah di jaringan akar yang memicu kondensasi uap air di dalam pembuluh kayu menuju atmosfer',
+          'Proses limpasan permukaan di sekitar perakaran yang mendorong infiltrasi balik dari daun menuju lapisan air tanah dangkal'
+        ],
+        answerIndex: 0,
+        hint: 'Cek sifat unik air nomor 3 (kohesi & adhesi) dan proses pendukung siklus air nomor 1 (transpirasi).',
+        explanation: 'Kohesi (tarik-menarik antarmolekul air) dan adhesi (tarik-menarik dengan dinding pembuluh) memungkinkan air naik di batang tanaman, lalu dilepas sebagai uap dari daun melalui transpirasi.'
+      },
+      {
+        id: 17,
+        topic: 'siklus-air',
+        question: 'Seorang ahli hidrologi membedakan perjalanan air hujan yang jatuh di kawasan hutan lindung: sebagian tertahan di tajuk pepohonan, sebagian meresap melewati zona perakaran menuju lapisan tanah dalam hingga mengisi akuifer, dan sisanya mengalir di atas permukaan menuju sungai. Urutan istilah yang tepat untuk ketiga proses tersebut adalah...',
+        options: [
+          'Intersepsi → Perkolasi → Aliran permukaan',
+          'Transpirasi → Kondensasi → Evaporasi',
+          'Perkolasi → Intersepsi → Presipitasi',
+          'Infiltrasi → Transpirasi → Kondensasi'
+        ],
+        answerIndex: 0,
+        hint: 'Cocokkan ketiga definisi tersebut dengan 4 poin pada slide "Proses Pendukung Siklus Air".',
+        explanation: 'Hujan yang tertahan tajuk pohon disebut intersepsi; air yang bergerak ke lapisan tanah lebih dalam mengisi air tanah disebut perkolasi; air hujan yang tidak meresap dan mengalir ke sungai/danau disebut aliran permukaan.'
+      },
+      {
+        id: 18,
+        topic: 'siklus-air',
+        question: 'Bila terjadi pencemaran limbah industri atau lindi TPA yang merembes hingga ke lapisan air tanah dalam, pemulihan kualitas air tanah tersebut memerlukan waktu yang sangat lama dibandingkan pencemaran pada aliran sungai karena...',
+        options: [
+          'Waktu tinggal air tanah mencapai puluhan hingga ribuan tahun, sedangkan waktu tinggal air di sungai hanya berkisar beberapa bulan',
+          'Waktu tinggal air tanah hanya sekitar 9 hari seperti atmosfer sehingga polutan langsung terikat permanen pada mineral batuan kedap air',
+          'Sungai mengalami siklus panjang melalui pembentukan gletser, sedangkan air tanah tidak pernah terlibat dalam proses siklus hidrologi',
+          'Air tanah tidak memiliki sifat pelarut universal sehingga zat pencemar tidak dapat diencerkan maupun dialirkan menuju laut'
+        ],
+        answerIndex: 0,
+        hint: 'Bandingkan angka perkiraan waktu tinggal air pada nomor 2 (sungai) dan nomor 4 (air tanah).',
+        explanation: 'Menurut slide Waktu Tinggal Air, sungai memiliki waktu tinggal beberapa bulan sehingga lebih cepat tergantikan, sedangkan air tanah memiliki waktu tinggal puluhan hingga ribuan tahun.'
+      },
+      {
+        id: 19,
+        topic: 'siklus-air',
+        question: 'Alih fungsi hutan menjadi kawasan permukiman berbeton dan beraspal luas di wilayah hulu dan perkotaan secara simultan memicu banjir saat musim hujan sekaligus kekeringan saat kemarau. Mekanisme gangguan siklus hidrologi yang menjelaskannya adalah...',
+        options: [
+          'Hilangnya daerah resapan akibat penebangan hutan dan permukaan kedap air menghambat infiltrasi serta perkolasi pengisian air tanah, sehingga memperbesar limpasan permukaan',
+          'Permukaan beton meningkatkan laju transpirasi vegetasi secara drastis sehingga awan hujan hanya terbentuk di atas wilayah lautan lepas (siklus pendek)',
+          'Penebangan hutan menurunkan suhu udara lokal sehingga proses evaporasi terhenti total dan menghilangkan seluruh cadangan air di atmosfer',
+          'Aspal dan beton mempercepat perkolasi air hujan menuju lapisan batuan dalam sehingga sungai di permukaan kehilangan seluruh debit alirannya'
+        ],
+        answerIndex: 0,
+        hint: 'Hubungkan poin 1 (penebangan hutan) dan poin 2 (permukaan kedap air) pada slide "Gangguan pada Siklus Air".',
+        explanation: 'Penebangan hutan mengurangi daerah resapan dan permukaan kedap air (beton/aspal) menghambat air meresap ke tanah (infiltrasi/perkolasi), sehingga air menjadi limpasan banjir saat hujan dan cadangan air tanah berkurang saat kemarau.'
+      },
+      {
+        id: 20,
+        topic: 'siklus-air',
+        question: 'Dalam kajian fisiologi cairan tubuh pada materi, mengapa pria dewasa umumnya memiliki persentase kadar air tubuh lebih tinggi (±60%) dibandingkan wanita dewasa (±55%), dan mengapa kadar air tubuh menurun pada kelompok lansia (±50%)?',
+        options: [
+          'Jaringan otot pada pria dewasa menyimpan lebih banyak air dibandingkan jaringan lemak pada wanita dewasa, dan proporsi massa cairan tubuh terus menurun seiring bertambahnya usia pada lansia',
+          'Pria dewasa memiliki laju filtrasi ginjal yang lebih lambat daripada wanita dewasa, sedangkan lansia mengalami peningkatan kadar lemak subkutan yang mengikat air bebas',
+          'Wanita dewasa membutuhkan asupan cairan harian kurang dari 1 liter per hari, sedangkan lansia memiliki proporsi air intraseluler setara dengan bayi baru lahir (±75%)',
+          'Kadar air tubuh hanya ditentukan oleh suhu lingkungan tempat tinggal dan tidak berkaitan dengan komposisi jaringan otot maupun jaringan lemak tubuh'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan keterangan di bawah angka persentase pada tabel "Kadar Air dalam Tubuh".',
+        explanation: 'Slide menjelaskan: pria dewasa (±60%) karena otot menyimpan lebih banyak air, wanita dewasa (±55%) karena jaringan lemak menyimpan lebih sedikit air, dan lansia (±50%) karena kadar air menurun seiring usia.'
+      },
+      {
+        id: 21,
+        topic: 'siklus-air',
+        question: 'Ketika seseorang beraktivitas fisik berat di cuaca panas sehingga berkeringat banyak namun kurang minum, ginjal berupaya mempertahankan keseimbangan cairan tubuh. Tanda klinis awal dehidrasi beserta fungsi fisiologis air yang terganggu menurut materi adalah...',
+        options: [
+          'Urine berwarna pekat dan jarang buang air kecil akibat terganggunya fungsi pembuangan sisa metabolisme melalui ginjal serta pengaturan suhu tubuh',
+          'Urine menjadi sangat jernih dan bervolume besar karena air tidak lagi berfungsi sebagai pelarut serta pengangkut oksigen dan hormon dalam darah',
+          'Penurunan suhu tubuh secara mendadak karena penguapan keringat meningkat tanpa memerlukan cadangan cairan dari makanan maupun minuman',
+          'Peningkatan pelumasan sendi dan kelembapan mata akibat konsentrasi zat gizi yang semakin pekat di dalam seluruh jaringan tubuh'
+        ],
+        answerIndex: 0,
+        hint: 'Hubungkan slide "Fungsi Air bagi Tubuh Manusia" dengan "Tanda kekurangan cairan" pada slide Kebutuhan Air dan Dehidrasi.',
+        explanation: 'Air berfungsi mengatur suhu tubuh (via penguapan keringat) dan membuang sisa metabolisme lewat urine; saat kekurangan cairan muncul tanda haus, mulut kering, urine pekat, jarang BAK, pusing, dan lemas.'
+      },
+      {
+        id: 22,
+        topic: 'siklus-air',
+        question: 'Dalam evaluasi kualitas air minum secara komprehensif, parameter fisik (bau, warna, rasa, kekeruhan, suhu), kimia (pH, kesadahan, timbal, merkuri, nitrat, nitrit), dan biologis (koliform, E. coli) harus dinilai bersamaan. Mengapa pengujian parameter fisik saja TIDAK cukup untuk menyatakan air layak konsumsi?',
+        options: [
+          'Air yang jernih, tidak berbau, dan tidak berwarna tetap dapat mengandung mikroorganisme patogen (seperti E. coli atau virus Hepatitis A) maupun logam berat beracun (timbal, merkuri) di atas batas aman',
+          'Parameter fisik hanya berlaku untuk air pertanian dan industri, sedangkan air minum domestik cukup diuji menggunakan parameter kesadahan dan suhu saja',
+          'Bakteri koliform dan E. coli selalu menyebabkan perubahan warna air menjadi cokelat pekat sehingga keberadaan patogen pasti terlihat secara kasat mata',
+          'Logam berat seperti timbal dan merkuri akan menguap seluruhnya apabila air disimpan di dalam wadah tertutup sebelum dilakukan pemeriksaan laboratorium'
+        ],
+        answerIndex: 0,
+        hint: 'Bandingkan ketiga kelompok parameter kualitas air dengan ciri air layak konsumsi pada materi Prof. Irnawati.',
+        explanation: 'Ciri air layak konsumsi mensyaratkan bebas mikroorganisme patogen dan bahan kimia berbahaya di atas batas aman, bukan hanya memenuhi syarat fisik (tidak berbau, berwarna, berasa).'
+      },
+      {
+        id: 23,
+        topic: 'siklus-air',
+        question: 'Manakah kelompok penyakit di bawah ini yang seluruhnya merupakan penyakit bawaan air (waterborne diseases) yang dapat dicegah melalui penyediaan air bersih, sanitasi layak, dan cuci tangan pakai sabun menurut materi?',
+        options: [
+          'Diare, disentri, kolera, tifus, dan Hepatitis A',
+          'Diare, kolera, malaria, demam berdarah dengue, dan filariasis',
+          'Tifus, Hepatitis B, tuberkulosis paru, dan infeksi saluran pernapasan akut',
+          'Disentri, leptospirosis, skabies, katarak, dan hipertensi esensial'
+        ],
+        answerIndex: 0,
+        hint: 'Cek daftar penyakit di kotak "Penyakit bawaan air" pada slide Air dan Kesehatan Masyarakat.',
+        explanation: 'Materi secara spesifik mencantumkan lima contoh penyakit bawaan air: diare, disentri, kolera, tifus, dan Hepatitis A.'
+      },
+      {
+        id: 24,
+        topic: 'siklus-air',
+        question: 'Sebuah rumah tangga sudah merebus air minum hingga mendidih, namun anggota keluarganya masih sering mengalami diare karena mengambil air matang dari panci terbuka menggunakan gelas yang dicelupkan langsung dengan tangan. Berdasarkan prinsip sanitasi dan higiene air minum dalam materi, langkah yang dilanggar adalah...',
+        options: [
+          'Menyimpan air dengan aman menggunakan wadah yang bersih dan tertutup serta mengambilnya menggunakan gayung bertangkai',
+          'Melakukan koagulasi kimia menggunakan tawas sebelum proses perebusan air hingga titik didih 100°C',
+          'Menggunakan saringan pasir lambat berkecepatan rendah sebelum air dimasukkan ke dalam wadah penyimpanan',
+          'Menambahkan kaporit dosis tinggi ke dalam air yang sudah direbus mendidih agar tidak tercemar kembali'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan poin ke-4 pada slide "Sanitasi dan Higiene".',
+        explanation: 'Poin ke-4 sanitasi dan higiene air minum menegaskan: "Simpan dengan aman: gunakan wadah bersih dan tertutup, ambil dengan gayung bertangkai" untuk mencegah kontaminasi ulang oleh tangan.'
+      },
+      {
+        id: 25,
+        topic: 'siklus-air',
+        question: 'Dalam alokasi pemanfaatan air tawar global untuk menopang ekosistem dan kehidupan manusia, sektor yang menyerap porsi terbesar (~70%) dibandingkan sektor industri maupun domestik adalah...',
+        options: [
+          'Pertanian dan pangan (irigasi tanaman, minum ternak, pengolahan makanan, dan perikanan)',
+          'Pembangkit listrik tenaga air dan sistem pendingin reaktor industri berat perkotaan',
+          'Kebutuhan domestik rumah tangga seperti minum, mandi, mencuci, dan sanitasi lingkungan',
+          'Transportasi sungai internasional dan pemeliharaan lahan basah buatan di wilayah pesisir'
+        ],
+        answerIndex: 0,
+        hint: 'Cek angka persentase 70% pada slide "Air bagi Ekosistem dan Manusia".',
+        explanation: 'Sekitar 70% penggunaan air tawar dunia dialokasikan untuk sektor pertanian dan pangan (irigasi tanaman, minum ternak, pengolahan makanan, dan perikanan).'
+      },
+      // ==================== TOPIK 3: PENGOLAHAN LIMBAH & SAMPAH DOMESTIK (13 SOAL) ====================
+      {
+        id: 26,
+        topic: 'limbah-3r',
+        question: 'Berdasarkan data capaian kinerja pengelolaan sampah tahun 2024 dari 323 kabupaten/kota di Indonesia (total timbulan 35.313.107,58 ton/tahun), ketimpangan terbesar dalam sistem pengelolaan sampah nasional saat ini terletak pada...',
+        options: [
+          'Masih tingginya sampah tidak terkelola sebesar 61,37% serta sangat rendahnya porsi pengurangan sampah di sumber yang baru mencapai 1,11% dibandingkan penanganan sebesar 37,53%',
+          'Lebih dari 70% sampah nasional telah berhasil didaur ulang di sumber sehingga fasilitas TPA sanitary landfill mengalami kekurangan pasokan bahan baku',
+          'Porsi pengurangan sampah telah melampaui target KPI 2025 sebesar 30%, sedangkan porsi penanganan masih tertinggal di bawah angka 5%',
+          'Seluruh TPA di 323 kabupaten/kota telah beroperasi dengan metode sanitary landfill tanpa ada lagi praktik open dumping di lapangan'
+        ],
+        answerIndex: 0,
+        hint: 'Bandingkan angka pengurangan (1,11%), penanganan (37,53%), dan sampah tidak terkelola (61,37%) pada slide capaian tahun 2024.',
+        explanation: 'Data 2024 dari 323 kab/kota menunjukkan 61,37% sampah tidak terkelola, sedangkan 38,63% sampah terkelola didominasi penanganan (37,53%) dan pengurangan baru 1,11% (jauh dari target KPI 2025: pengurangan 30% & penanganan 70%).'
+      },
+      {
+        id: 27,
+        topic: 'limbah-3r',
+        question: 'Dalam kerangka regulasi pengelolaan sampah di Indonesia pada materi, instrumen hukum yang secara khusus mengatur Peta Jalan Pengurangan Sampah oleh Produsen (upstream) dan percepatan pembangunan PSEL berbasis teknologi ramah lingkungan berturut-turut adalah...',
+        options: [
+          'Permen LHK No. 75 Tahun 2019 dan Perpres No. 35 Tahun 2018',
+          'UU No. 18 Tahun 2008 dan Permendagri No. 7 Tahun 2021',
+          'PP No. 27 Tahun 2020 dan Permen LHK No. 14 Tahun 2021',
+          'Perpres No. 83 Tahun 2018 dan Permen PU No. 03 Tahun 2013'
+        ],
+        answerIndex: 0,
+        hint: 'Cek bagan "Regulasi Pengelolaan Sampah di Indonesia" pada kelompok Produser (Upstream) dan kelompok PSEL.',
+        explanation: 'Permen LHK No. 75/2019 mengatur Peta Jalan Pengurangan Sampah oleh Produsen, sedangkan Perpres No. 35/2018 mengatur Percepatan Pembangunan Instalasi Pengolah Sampah menjadi Energi Listrik (PSEL).'
+      },
+      {
+        id: 28,
+        topic: 'limbah-3r',
+        question: 'Sebuah pemerintah kota yang memiliki timbulan sampah 650 ton/hari berencana membangun fasilitas antara (SPA) di dalam wilayah kota karena jarak menuju TPA regional mencapai 32 km. Berdasarkan Permen PU No. 03 Tahun 2013, seluruh persyaratan teknis berikut wajib dipenuhi, KECUALI...',
+        options: [
+          'Jarak lokasi SPA ke permukiman terdekat paling sedikit 200 meter dan tidak memerlukan unit penampungan lindi',
+          'Luas lahan SPA skala kota lebih besar dari 20.000 m² dan penempatan lokasi dapat berada di dalam kota',
+          'Dilengkapi dengan ramp, sarana pemadatan, sarana alat angkut khusus, serta fasilitas penampungan lindi',
+          'Pengolahan lindi hasil pemadatan dapat dilakukan secara terpadu di lokasi SPA maupun dialirkan ke TPA'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan syarat jarak SPA ke permukiman terdekat (1 km vs 500 m untuk TPST) dan kelengkapan fasilitasnya pada slide Permen PU No. 03 Tahun 2013.',
+        explanation: 'SPA skala kota dipersyaratkan bila jarak TPA > 25 km dan timbulan > 500 ton/hari, dengan luas > 20.000 m², dilengkapi ramp, pemadatan, alat angkut khusus, penampungan lindi, dan jarak ke permukiman terdekat minimal 1 km (bukan 200 m).'
+      },
+      {
+        id: 29,
+        topic: 'limbah-3r',
+        question: 'Berdasarkan Permen PU No. 03 Tahun 2013 Pasal 17 Ayat (1), penentuan persyaratan sarana pemilahan dan pewadahan sampah didasarkan pada lima kriteria teknis, yaitu...',
+        options: [
+          'Volume sampah, jenis sampah, penempatan, jadwal pengumpulan, dan jenis sarana pengumpulan dan pewadahan',
+          'Luas wilayah kecamatan, jumlah petugas kebersihan, tarif retribusi bulanan, jarak ke TPA, dan jenis truk kompaktor',
+          'Kadar air sampah, nilai kalori bahan bakar, kapasitas mesin pencacah, jumlah bank sampah, dan luas zona penyangga',
+          'Tingkat pendidikan warga, kepadatan penduduk, jenis saluran drainase, warna tempat sampah, dan anggaran APBD'
+        ],
+        answerIndex: 0,
+        hint: 'Lihat teks Pasal 17 Ayat (1) di bagian kanan bawah slide "Cara Pemilahan Sampah — Permen PU No. 03 Tahun 2013".',
+        explanation: 'Pasal 17 Ayat (1) Permen PU No. 03/2013 menetapkan 5 dasar persyaratan sarana pemilahan dan pewadahan: (a) volume sampah, (b) jenis sampah, (c) penempatan, (d) jadwal pengumpulan, dan (e) jenis sarana pengumpulan dan pewadahan.'
+      },
+      {
+        id: 30,
+        topic: 'limbah-3r',
+        question: 'Dalam skema pengelolaan sampah berkelanjutan berdasarkan Permen PU No. 03 Tahun 2013 pada materi, hanya fraksi tertentu yang diangkut menuju TPA untuk pemrosesan akhir setelah melewati tahap pengolahan di TPS 3R/TPST. Fraksi sampah yang dikirim ke TPA tersebut adalah...',
+        options: [
+          'Residu (sisa sampah yang tidak dapat diolah menjadi pupuk, maggot, biogas, maupun material daur ulang)',
+          'Seluruh sampah organik basah dari pasar dan rumah tangga agar mempercepat produksi gas metana di TPA',
+          'Material daur ulang bernilai ekonomi tinggi yang tidak terserap oleh sektor bank sampah tingkat kelurahan',
+          'Limbah B3 rumah tangga seperti lampu neon dan baterai bekas untuk ditimbun bersama sampah domestik'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan tulisan pada bak truk di antara kolom "Pengolahan (TPS 3R / TPST)" dan "Pemrosesan Akhir (TPA)".',
+        explanation: 'Dalam skema Permen PU No. 03/2013, sampah organik dan anorganik diolah di TPS 3R/TPST menjadi pupuk, maggot, biogas, dan material daur ulang ke off-taker, sehingga hanya residu yang diangkut ke TPA.'
+      },
+      {
+        id: 31,
+        topic: 'limbah-3r',
+        question: 'Sebuah TPS 3R di kawasan perkotaan padat penduduk memiliki pasokan sampah organik yang fluktuatif (kadang sedikit, kadang banyak) dan bermitra dengan peternak ayam serta pembudidaya ikan lokal. Berdasarkan perbandingan teknologi pengolahan organik di TPS 3R pada materi, pilihan teknologi dan alasannya yang paling tepat adalah...',
+        options: [
+          'Black Soldier Fly (BSF) karena menghasilkan maggot segar untuk peternak ayam, maggot kering untuk pembudidaya ikan, serta kasgot, sedangkan biodigester memerlukan volume sampah besar dan kontinu',
+          'Biodigester anaerobik karena tidak memerlukan pasokan sampah kontinu untuk menjaga kestabilan produksi biogas serta menghasilkan pakan ikan berprotein tinggi',
+          'Insinerasi skala kecil karena sampah organik basah memiliki nilai kalor tertinggi tanpa memerlukan proses pengeringan awal sebelum pembakaran',
+          'Pemadatan mekanis menjadi RDF karena sampah organik basah dapat langsung menggantikan 30% kebutuhan batu bara pada boiler PLTU tanpa pemilahan'
+        ],
+        answerIndex: 0,
+        hint: 'Bandingkan catatan syarat operasi Biodigester (diperlukan volume besar & kontinu) dengan output pasar BSF pada slide Teknologi di TPS 3R.',
+        explanation: 'Biodigester memerlukan volume sampah besar dan kontinu demi kestabilan produksi gas, sedangkan BSF mengurai sampah organik menjadi maggot segar (peternak ayam), maggot kering (pembudidaya ikan), dan kasgot.'
+      },
+      {
+        id: 32,
+        topic: 'limbah-3r',
+        question: 'Berdasarkan latar belakang pembangunan TPA Regional Medan–Binjai–Deli Serdang–Karo (Mebidangro) pada materi, alasan mendesak perlunya TPA Regional di Kabupaten Deli Serdang adalah...',
+        options: [
+          'Kondisi TPA Terjun Kota Medan (luas 14 Ha dengan timbunan mencapai ±60 meter sejak 1993) sudah hampir penuh dan tidak tersedia lagi lahan perluasan di wilayah Kota Medan',
+          'TPA Terjun telah ditutup permanen sejak tahun 2017 sehingga seluruh sampah dari 21 kecamatan di Kota Medan saat ini dibuang langsung ke aliran sungai',
+          'Perda Provsu No. 2 Tahun 2017 melarang setiap kabupaten/kota di Sumatera Utara memiliki fasilitas TPS 3R maupun bank sampah di dalam batas administrasinya',
+          'Volume sampah Kota Medan menurun drastis di bawah 100 ton/hari sehingga operasional TPA Terjun dinilai tidak lagi ekonomis untuk dilanjutkan'
+        ],
+        answerIndex: 0,
+        hint: 'Hubungkan kondisi TPA Terjun (14 Ha, tinggi -/+ 60 m) dengan poin 1 slide "Latar Belakang TPA Regional".',
+        explanation: 'TPA Terjun di Kecamatan Marelan seluas 14 Ha telah menampung ±1.100 ton/hari sejak 1993 hingga ketinggian ±60 m dan hampir penuh tanpa lahan perluasan, sehingga ditetapkan TPA Regional Mebidangro di STM Hilir, Deli Serdang (±50,06 Ha).'
+      },
+      {
+        id: 33,
+        topic: 'limbah-3r',
+        question: 'Dalam peta jalur pelayanan TPA Regional Mebidang menuju SPA Terjun pada materi, terdapat dua rute utama yaitu Lintas Timur (sepanjang 50,43 km) dan Lintas Barat (sepanjang 29,84 km). Perbedaan karakteristik kedua jalur pelayanan tersebut adalah...',
+        options: [
+          'Lintas Timur menempuh jarak lebih panjang (50,43 km) melewati ruas Tol Amplas–Tol Belawan–Jl. Yos Sudarso, sedangkan Lintas Barat lebih pendek (29,84 km) melewati Jl. AH Nasution–Jl. Ngumban Surbakti–Jl. Kapten Sumarsono',
+          'Lintas Timur hanya digunakan khusus untuk pengangkutan limbah B3 medis, sedangkan Lintas Barat diperuntukkan bagi kendaraan pengangkut pupuk kompos dari TPA',
+          'Lintas Barat memiliki jarak tempuh hampir dua kali lebih jauh dibandingkan Lintas Timur karena harus memutar melalui wilayah Kabupaten Karo dan Kota Binjai',
+          'Kedua jalur pelayanan tersebut tidak terhubung dengan SPA Terjun dan langsung bermuara pada pelabuhan ekspor limbah non-B3 di Belawan'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan tabel "Jalur Pelayanan TPA Regional - SPA Terjun" pada slide peta jalur pelayanan.',
+        explanation: 'Pada tabel peta jalur pelayanan: Lintas Timur memiliki panjang 50,43 km (via Tol Amplas–Tol Belawan–Yos Sudarso–Marelan Raya), sedangkan Lintas Barat memiliki panjang 29,84 km (via AH Nasution–Ngumban Surbakti–Gagak Hitam–Kapten Sumarsono).'
+      },
+      {
+        id: 34,
+        topic: 'limbah-3r',
+        question: 'Dalam kerangka pendekatan Circular Economy untuk pengendalian sampah plastik pada materi, terdapat empat kondisi pendukung (enabling environment) yang diperlukan agar industri daur ulang dalam negeri berkembang, yaitu...',
+        options: [
+          'Insentif fiskal, kebijakan pengurangan/phase-down impor scrap, penerapan Extended Producer Responsibility (EPR), serta standardisasi produk daur ulang dan dorongan recycling content',
+          'Pembangunan insinerator berkapasitas besar di setiap kelurahan, penghapusan retribusi sampah, pelarangan bank sampah, dan peningkatan kuota impor limbah plastik luar negeri',
+          'Pemberian subsidi bahan bakar fosil bagi pabrik plastik sekali pakai, pembebasan pajak produk styrofoam, dan penutupan sektor informal pemulung/pelapak',
+          'Pengalihan seluruh sampah rumah tangga ke sistem open dumping, penghentian pemilahan sampah di sumber, dan penghapusan standar kualitas produk daur ulang'
+        ],
+        answerIndex: 0,
+        hint: 'Cek 4 poin pada slide "2. Circular Economy — b. Kondisi (Environment) yang mendukung".',
+        explanation: 'Empat kondisi pendukung Circular Economy adalah: (1) insentif fiskal, (2) kebijakan pengurangan/phase-down impor scrap agar sampah domestik terserap, (3) kebijakan EPR, dan (4) standardisasi produk daur ulang serta dorongan penggunaan recycling content.'
+      },
+      {
+        id: 35,
+        topic: 'limbah-3r',
+        question: 'Menurut tabel analisis kebutuhan pellet sampah sebagai pengganti batu bara PLTU (sumber PT PLN) dalam materi, 1 ton pellet sampah dihasilkan dari ±2 ton sampah. Jika total kebutuhan pellet sampah pada seluruh boiler (CFB, PC, dan Stoker) mencapai 8.399 ton/hari, maka potensi sampah yang dibutuhkan adalah...',
+        options: [
+          'Sekitar 16.798 ton/hari atau setara ±8,4% dari total timbulan sampah di Indonesia, dengan porsi kebutuhan persentase substitusi terbesar berada pada boiler tipe Stoker (30%)',
+          'Sekitar 4.200 ton/hari atau setara ±2,1% dari total sampah Indonesia, dengan porsi substitusi terbesar berada pada boiler tipe Pulverised Coal (PC) sebesar 30%',
+          'Sekitar 25.197 ton/hari atau setara ±15,0% dari total sampah Indonesia, dengan seluruh tipe boiler menggunakan persentase campuran pellet yang sama yaitu 10%',
+          'Sekitar 8.399 ton/hari atau setara ±4,2% dari total sampah Indonesia, dengan boiler tipe Circulating Fluidized Bed (CFB) menyerap lebih dari 5.796 ton pellet per hari'
+        ],
+        answerIndex: 0,
+        hint: 'Periksa baris TOTAL dan catatan kaki pada slide "Analisis Kebutuhan Pellet Sampah di Indonesia sebagai Pengganti Batubara PLTU".',
+        explanation: 'Total kebutuhan pellet = 8.399 ton/hari (CFB 523,92 + PC 2.079,84 + Stoker 5.796). Karena 1 ton pellet butuh ±2 ton sampah, potensi sampah yang dapat menjadi RDF adalah 16.798 ton/hari (±8,4% total sampah Indonesia), dengan Stoker menyerap 30%.'
+      },
+      {
+        id: 36,
+        topic: 'limbah-3r',
+        question: 'Pada studi kasus RDF Plant Kabupaten Cilacap (kapasitas input 120 ton sampah/hari menghasilkan 41 ton RDF/hari), meskipun hasil uji teknis melampaui target (waktu panen pengeringan 19,6 hari dari target 21 hari), fasilitas tersebut mengalami kendala operasional berupa...',
+        options: [
+          'Belum adanya kesepakatan harga pemanfaatan hasil antara Pemkab Cilacap dengan PT Semen Indonesia, DLH belum mengukur nilai kalori RDF, serta belum dilakukan serah terima aset untuk operasi penuh',
+          'Kadar air output RDF masih berada di atas 57,60% sehingga tidak dapat dibakar di dalam kiln semen dan menyebabkan kerusakan pada mesin pencacah Metso',
+          'Nilai kalori output turun drastis menjadi 697 kcal/kg akibat pencampuran limbah B3 industri ke dalam alur segregasi dan pengeringan biodrying',
+          'Penolakan warga sekitar TPA Tritih Lor karena fasilitas RDF tidak dilengkapi unit penyaringan maupun pengemasan akhir produk'
+        ],
+        answerIndex: 0,
+        hint: 'Cek bagian "Kendala operasional" pada slide "DATA RDF KABUPATEN CILACAP (2)".',
+        explanation: 'Tiga kendala operasional RDF Cilacap dalam materi adalah: (1) belum ada kesepakatan harga antara Pemkab Cilacap dan PT Semen Indonesia, (2) DLH belum mengukur nilai kalori RDF yang dihasilkan, dan (3) belum dapat beroperasi penuh karena belum diserahterimakan.'
+      },
+      {
+        id: 37,
+        topic: 'limbah-3r',
+        question: 'Dalam metode TOSS (Tempat Olah Sampah Setempat) skala komunitas pada pilot plant TPA Kongok Lombok, proses "peuyeumisasi" dilakukan sebelum pencacahan dan pencetakan pellet dengan cara...',
+        options: [
+          'Menumpuk sampah organik dalam kotak bambu/wadah berventilasi dan menyiramkan bioaktivator selama 7 hari untuk menurunkan kadar air dan mempercepat stabilisasi biomassa',
+          'Membakar sampah plastik bersuhu tinggi di dalam reaktor pirolisis tertutup selama 24 jam hingga terbentuk cairan bahan bakar sintetis',
+          'Merendam campuran sampah organik dan non-organik di dalam kolam anaerob selama 30 hari untuk memanen gas metana murni',
+          'Mencampurkan abu batu bara PLTU dengan lumpur tinja kering pada rasio 50:50 sebelum dipanaskan menggunakan mesin briket'
+        ],
+        answerIndex: 0,
+        hint: 'Lihat diagram "Proses Produksi Biomasa Pellet RDF" dan foto tahapan "Peuyeumisasi Process" pada slide TOSS.',
+        explanation: 'Proses peuyeumisasi pada TOSS merupakan penumpukan sampah organik dengan pemberian bioaktivator selama 7 hari (di dalam kotak bambu) sebelum dilanjutkan ke proses pencacahan, pencetakan pellet, dan pengeringan alami.'
+      },
+      {
+        id: 38,
+        topic: 'limbah-3r',
+        question: 'Berdasarkan hasil uji laboratorium proximate & ultimate serta uji pembakaran co-firing batubara dan pellet RDF oleh PLN, perbandingan perilaku campuran pellet 5% terhadap 10%–15% menunjukkan bahwa...',
+        options: [
+          'Pada campuran pellet 5% batubara dan RDF terbakar sempurna (meski abu masih berbentuk silinder karena tekanan udara primer kecil), sedangkan pada campuran 10% dan 15% terjadi aglomerasi yang mengganggu fluidisasi boiler',
+          'Pada campuran pellet 5% terjadi aglomerasi hebat di dalam fluidized bed simulator, sedangkan pada campuran 15% seluruh emisi sulfur dan abu hilang sepenuhnya',
+          'Penambahan 5% pellet RDF menurunkan kadar abu (ash) dari 7,70% menjadi 5,10% serta menaikkan nilai kalor bahan bakar sehingga aliran bahan bakar berkurang 4%',
+          'Co-firing biomassa meningkatkan emisi gas rumah kaca seperti CO₂, SO₂, dan NO₂ secara signifikan akibat kenaikan suhu furnace sisi bawah'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan hasil uji abu (5% vs 10% & 15%) dan 4 poin kesimpulan pengujian PLN di akhir slide Pengolahan Limbah Domestik.',
+        explanation: 'Uji PLN membuktikan campuran pellet 5% terbakar sempurna (kadar abu 7,70% vs batubara murni 5,10%), sedangkan pada campuran 10% dan 15% terjadi aglomerasi bed material yang mengganggu kinerja fluidisasi boiler.'
+      },
+      // ==================== TOPIK 4: TEKNOLOGI TEPAT GUNA (TTG) PENYARINGAN FE & MN (12 SOAL) ====================
+      {
+        id: 39,
+        topic: 'ttg-fe-mn',
+        question: 'Air tanah dalam (sumur bor) pada awalnya sering tampak jernih saat baru dipompa, tetapi berubah menjadi kuning kecokelatan hingga keruh setelah didiamkan beberapa jam di bak penampungan terbuka. Penjelasan kimiawi yang paling tepat atas fenomena ini adalah...',
+        options: [
+          'Pada kondisi air tanah miskin oksigen, besi larut sebagai ion Fe²⁺ yang tidak berwarna; setelah kontak dengan oksigen udara, Fe²⁺ teroksidasi menjadi Fe³⁺ dan terhidrolisis menjadi endapan Fe(OH)₃ cokelat kemerahan',
+          'Pada kondisi air tanah kaya oksigen, besi mengendap sebagai Fe²⁺ di dasar akuifer, lalu berubah menjadi gas hidrogen sulfida yang mewarnai air saat terkena sinar matahari',
+          'Ion mangan Mn²⁺ langsung bereaksi dengan gas nitrogen di udara membentuk endapan Fe(OH)₃ berwarna hitam pekat dalam waktu kurang dari satu menit',
+          'Kandungan Total Dissolved Solid (TDS) di atas 300 mg/L menyebabkan korosi instan pada dinding bak keramik sehingga melepaskan pigmen karat ke dalam air bersih'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan perubahan valensi besi dari kondisi reduktif (miskin oksigen) menuju kondisi teroksidasi setelah kontak udara.',
+        explanation: 'Besi larut sebagai ion Fe²⁺ (jernih) pada air tanah miskin oksigen. Setelah kontak dengan udara, oksidasi dan hidrolisis mengubahnya menjadi flok Fe(OH)₃ berwarna cokelat kemerahan.'
+      },
+      {
+        id: 40,
+        topic: 'ttg-fe-mn',
+        question: 'Dalam pengolahan air tanah yang mengandung Fe dan Mn secara bersamaan melalui aerasi pada pH netral (6,5–7,5), endapan besi terbentuk jauh lebih cepat dibandingkan endapan mangan karena...',
+        options: [
+          'Oksidasi Mn²⁺ menjadi MnO₂ berlangsung lambat pada pH netral dan membutuhkan pH lebih tinggi serta kebutuhan oksigen teoretis lebih besar (±0,29 mg O₂/mg Mn) dibandingkan Fe (±0,14 mg O₂/mg Fe)',
+          'Ion Fe²⁺ tidak memerlukan oksigen sama sekali untuk membentuk endapan Fe(OH)₃, sedangkan Mn²⁺ hanya dapat diendapkan melalui penyaringan pasir lambat tanpa aerasi',
+          'Batas baku mutu mangan (0,2 mg/L) dua kali lebih longgar daripada besi (0,1 mg/L) sehingga sebagian besar ion Mn²⁺ dibiarkan tetap terlarut dalam air bersih',
+          'Endapan MnO₂ memiliki massa jenis lebih ringan daripada air sehingga selalu mengapung di permukaan bak pengendap dan menyumbat saluran pelimpah'
+        ],
+        answerIndex: 0,
+        hint: 'Bandingkan karakteristik reaksi oksidasi Fe dan Mn pada slide "Besi dan Mangan dalam Air" serta slide "Prinsip Penyaringan Fe dan Mn".',
+        explanation: 'Oksidasi Mn²⁺ membentuk endapan hitam MnO₂ berlangsung lebih lambat pada pH netral, membutuhkan pH lebih tinggi, serta memerlukan O₂ teoretis ±0,29 mg/mg Mn (lebih dari dua kali kebutuhan Fe yaitu ±0,14 mg/mg Fe).'
+      },
+      {
+        id: 41,
+        topic: 'ttg-fe-mn',
+        question: 'Sebuah sumur gali di permukiman memiliki kandungan Fe terlarut sebesar 2,5 mg/L dan Mn terlarut sebesar 1,0 mg/L. Berdasarkan stoikiometri reaksi dalam materi, berapakah kebutuhan oksigen (O₂) teoretis minimum yang diperlukan untuk mengoksidasi seluruh Fe dan Mn dalam 1.000 liter (1 m³) air tersebut?',
+        options: [
+          '0,64 gram O₂ (terdiri atas 0,35 gram untuk Fe dan 0,29 gram untuk Mn)',
+          '0,35 gram O₂ (terdiri atas 0,14 gram untuk Fe dan 0,21 gram untuk Mn)',
+          '6,40 gram O₂ (terdiri atas 3,50 gram untuk Fe dan 2,90 gram untuk Mn)',
+          '0,43 gram O₂ (terdiri atas 0,29 gram untuk Fe dan 0,14 gram untuk Mn)'
+        ],
+        answerIndex: 0,
+        hint: 'Gunakan angka kebutuhan teoretis: ±0,14 mg O₂ per mg Fe dan ±0,29 mg O₂ per mg Mn. Hitung dulu total mg Fe dan Mn dalam 1.000 L air.',
+        explanation: 'Dalam 1.000 L air: total Fe = 2,5 mg/L × 1.000 L = 2.500 mg (butuh O₂ = 2.500 × 0,14 = 350 mg = 0,35 g); total Mn = 1,0 mg/L × 1.000 L = 1.000 mg (butuh O₂ = 1.000 × 0,29 = 290 mg = 0,29 g). Total O₂ teoretis = 0,35 + 0,29 = 0,64 gram.'
+      },
+      {
+        id: 42,
+        topic: 'ttg-fe-mn',
+        question: 'Hasil uji laboratorium air sumur bor milik warga menunjukkan parameter berikut: pH = 7,1; Kekeruhan = 2,2 NTU; TDS = 240 mg/L; Fe terlarut = 0,18 mg/L; dan Mn terlarut = 0,22 mg/L. Jika dibandingkan dengan Permenkes RI No. 2 Tahun 2023 untuk air higiene dan sanitasi, kesimpulan yang tepat adalah...',
+        options: [
+          'Air belum memenuhi baku mutu karena kadar Mangan (0,22 mg/L) melebihi batas maksimum 0,1 mg/L, meskipun pH, kekeruhan, TDS, dan Fe (≤ 0,2 mg/L) sudah memenuhi syarat',
+          'Air sudah memenuhi seluruh parameter baku mutu karena batas maksimum Fe dan Mn masing-masing adalah 0,3 mg/L dan 0,5 mg/L untuk keperluan higiene sanitasi',
+          'Air tidak memenuhi syarat pada parameter Fe terlarut dan kekeruhan karena batas maksimum keduanya berturut-turut adalah 0,1 mg/L dan 1 NTU',
+          'Air harus ditolak seluruhnya karena nilai TDS sebesar 240 mg/L sudah melampaui ambang batas maksimum air higiene sanitasi yaitu 100 mg/L'
+        ],
+        answerIndex: 0,
+        hint: 'Cek satu per satu nilai parameter pada tabel Permenkes RI No. 2 Tahun 2023 (Fe max 0,2 mg/L; Mn max 0,1 mg/L; Kekeruhan < 3 NTU; TDS < 300 mg/L; pH 6,5–8,5).',
+        explanation: 'Berdasarkan Permenkes RI No. 2 Tahun 2023: pH (6,5–8,5), kekeruhan (<3 NTU), TDS (<300 mg/L), dan Fe (≤0,2 mg/L) semuanya memenuhi syarat, tetapi Mn (0,22 mg/L) melebihi batas maksimum 0,1 mg/L.'
+      },
+      {
+        id: 43,
+        topic: 'ttg-fe-mn',
+        question: 'Selain menimbulkan noda karat pada pakaian dan kerak pada pipa distribusi, keberadaan Fe dan Mn yang tinggi di dalam air baku dapat menggagalkan upaya pengendalian penyakit bawaan air secara tidak langsung karena...',
+        options: [
+          'Fe dan Mn menyerap klor sehingga efektivitas proses desinfeksi terganggu, serta penolakan warga terhadap air berwarna dapat mendorong mereka beralih ke sumber air lain yang tidak aman',
+          'Endapan Fe(OH)₃ dan MnO₂ menjadi nutrisi utama yang mempercepat pembelahan sel virus Hepatitis A dan parasit protozoa di dalam bak penampungan tertutup',
+          'Ion Fe²⁺ menaikkan pH air secara ekstrem di atas 11 sehingga seluruh senyawa kaporit menguap menjadi gas beracun sebelum menyentuh mikroorganisme',
+          'Bakteri besi menghasilkan antibiotik alami yang membuat bakteri E. coli menjadi kebal terhadap proses perebusan air hingga titik didih'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan poin ketiga pada kotak "Higiene dan sanitasi" serta catatan kaki pada slide "Dampak Fe dan Mn bagi Higiene dan Sanitasi".',
+        explanation: 'Fe dan Mn bereaksi/menyerap klor sehingga menurunkan sisa klor aktif untuk desinfeksi; selain itu, air yang kuning/berbau membuat warga menolak memakainya dan berisiko beralih ke sumber air tercemar.'
+      },
+      {
+        id: 44,
+        topic: 'ttg-fe-mn',
+        question: 'Sebuah daerah terpencil yang belum terjangkau aliran listrik PLN memiliki air sumur gali dengan kadar Fe tinggi. Berdasarkan pertimbangan Teknologi Tepat Guna (TTG) skala rumah tangga, kombinasi sistem aerasi yang paling direkomendasikan adalah...',
+        options: [
+          'Aerator terjun (cascade) atau aerator tray karena memanfaatkan gravitasi untuk memperluas kontak air dengan udara tanpa memerlukan listrik maupun tekanan pompa tinggi',
+          'Aerator gelembung (diffuser) yang dikombinasikan dengan aerator semprot (spray) bertekanan tinggi karena paling hemat energi dan tidak membutuhkan perawatan',
+          'Injeksi kalium permanganat dosis berlebih tanpa unit aerasi maupun bak sedimentasi agar oksidasi berlangsung dalam hitungan detik',
+          'Saringan pasir lambat berkecepatan 10 m/jam yang langsung dihubungkan ke sumur gali tanpa tahap pra-aerasi maupun pengendapan flok'
+        ],
+        answerIndex: 0,
+        hint: 'Bandingkan kebutuhan listrik/tekanan pada keempat jenis aerator di slide "Aerasi: Tahap Oksidasi Awal".',
+        explanation: 'Aerator spray memerlukan tekanan dan aerator diffuser memerlukan pompa udara serta listrik; sedangkan aerator terjun (cascade) dan aerator tray bekerja sederhana tanpa listrik sehingga ideal untuk TTG rumah tangga.'
+      },
+      {
+        id: 45,
+        topic: 'ttg-fe-mn',
+        question: 'Dalam rancangan unit pengolahan Fe dan Mn, mengapa bak sedimentasi (pengendapan) yang dilengkapi sekat dan saluran pengurasan lumpur ditempatkan SETELAH proses aerasi dan SEBELUM unit filtrasi?',
+        options: [
+          'Memberi waktu tinggal agar flok besar Fe(OH)₃ dan MnO₂ mengendap di dasar bak sehingga menurunkan beban padatan pada media filter dan membuat frekuensi pencucian filter lebih jarang',
+          'Meningkatkan kecepatan aliran filtrasi hingga di atas 20 m/jam agar lapisan karbon aktif di bagian atas filter tidak mengalami kontak terlalu lama dengan air olahan',
+          'Mengembalikan ion Fe³⁺ yang sudah teroksidasi menjadi bentuk terlarut Fe²⁺ agar mudah melewati lapisan kerikil penyangga di dasar bak filtrasi',
+          'Menghilangkan kebutuhan proses desinfeksi akhir karena seluruh bakteri E. coli otomatis mati akibat tekanan hidrostatis di dasar bak pengendap'
+        ],
+        answerIndex: 0,
+        hint: 'Lihat penjelasan kotak "Sedimentasi" pada slide "Oksidasi Tambahan dan Sedimentasi".',
+        explanation: 'Bak sedimentasi memberi waktu bagi flok besar Fe(OH)₃ dan MnO₂ untuk mengendap dan dikuras lewat saluran lumpur, sehingga mengurangi beban penyumbatan pada media filter.'
+      },
+      {
+        id: 46,
+        topic: 'ttg-fe-mn',
+        question: 'Seorang operator TTG menambahkan oksidator kimia berupa kalium permanganat (KMnO₄) untuk mempercepat oksidasi mangan yang lambat, namun air hasil olahan justru berubah warna menjadi merah muda. Kesalahan operasional yang terjadi beserta solusinya adalah...',
+        options: [
+          'Dosis kalium permanganat yang diberikan berlebih sehingga meninggalkan residu warna merah muda; dosis oksidator harus dikendalikan dan sisa warna/bau dapat diserap oleh media karbon aktif granular',
+          'Terjadi kekurangan oksigen terlarut di dalam bak sedimentasi sehingga kalium permanganat bereaksi dengan kerikil kasar membentuk endapan mangan hidroksida merah muda',
+          'Kecepatan filtrasi saringan pasir lambat terlalu rendah (0,1 m/jam) sehingga kalium permanganat terurai menjadi ion Fe²⁺ yang berwarna merah muda',
+          'Kalium permanganat hanya boleh digunakan apabila pH air baku berada di bawah 4,0 dan tidak boleh dikombinasikan dengan unit aerasi maupun filtrasi'
+        ],
+        answerIndex: 0,
+        hint: 'Cek baris "Kalium permanganat" pada tabel oksidator tambahan dan baris "Karbon aktif granular" pada tabel media filter.',
+        explanation: 'Kalium permanganat mengoksidasi Fe dan Mn kuat, tetapi dosis berlebih membuat air berwarna merah muda; oleh karena itu dosis harus dikendalikan dan dilengkapi karbon aktif granular untuk menyerap warna dan bau.'
+      },
+      {
+        id: 47,
+        topic: 'ttg-fe-mn',
+        question: 'Dalam penyusunan media filter multi-lapisan untuk penyaringan Fe dan Mn (dari atas ke bawah: antrasit/karbon aktif → pasir silika/pasir mangan → kerikil halus → kerikil kasar), fungsi spesifik penambahan lapisan antrasit di bagian atas dan pasir mangan (MnO₂) pada lapisan media utama adalah...',
+        options: [
+          'Antrasit menahan flok lebih dalam pada filter dua media untuk mengurangi penyumbatan permukaan, sedangkan pasir mangan (MnO₂) bertindak sebagai katalis oksidasi dan adsorpsi Fe serta Mn',
+          'Antrasit berfungsi sebagai lapisan penyangga dasar agar pasir tidak hanyut ke pipa outlet, sedangkan pasir mangan berfungsi menurunkan pH air hingga bersifat asam kuat',
+          'Antrasit membunuh seluruh mikroorganisme patogen secara biologis, sedangkan pasir mangan menggantikan fungsi bak sedimentasi sehingga aerasi tidak lagi diperlukan',
+          'Keduanya hanya berfungsi sebagai pemberat fisik agar lapisan kerikil kasar tidak mengapung saat dilakukan pencucian balik (backwash) bertekanan tinggi'
+        ],
+        answerIndex: 0,
+        hint: 'Periksa kolom "Fungsi" dan "Catatan" untuk Antrasit serta Pasir mangan (MnO₂) pada tabel Media Filter.',
+        explanation: 'Antrasit pada lapisan atas filter dua media menahan flok lebih dalam sehingga mengurangi penyumbatan cepat, sedangkan pasir mangan (MnO₂) berfungsi sebagai katalis oksidasi dan adsorpsi Fe serta Mn (yang dapat diregenerasi dengan oksidator).'
+      },
+      {
+        id: 48,
+        topic: 'ttg-fe-mn',
+        question: 'Perbandingan teknis yang paling tepat antara Saringan Pasir Cepat (Rapid Sand Filter) dan Saringan Pasir Lambat (Slow Sand Filter) dalam pengolahan Fe dan Mn adalah...',
+        options: [
+          'Saringan pasir cepat bekerja pada kecepatan ±5–10 m/jam dengan mekanisme fisik di seluruh kedalaman media dan dibersihkan via backwash (lahan kecil), sedangkan saringan pasir lambat berkecepatan ±0,1–0,4 m/jam dengan mekanisme fisik-biologis di permukaan dan dibersihkan dengan pengerukan lapisan pasir atas (lahan luas)',
+          'Saringan pasir cepat memiliki kecepatan ±0,1–0,4 m/jam dan membutuhkan lahan sangat luas tanpa perlu pra-aerasi, sedangkan saringan pasir lambat berkecepatan ±5–10 m/jam dan dibersihkan menggunakan pencucian balik (backwash)',
+          'Saringan pasir cepat hanya menyaring secara biologis pada lapisan lendir permukaan, sedangkan saringan pasir lambat menyaring secara fisik pada seluruh kedalaman kerikil penyangga',
+          'Keduanya memiliki kecepatan filtrasi yang sama (±5 m/jam), namun saringan pasir lambat lebih ringkas untuk rumah tangga karena tidak pernah memerlukan pembersihan media'
+        ],
+        answerIndex: 0,
+        hint: 'Cek keempat baris perbandingan pada tabel "Saringan Pasir Cepat dan Lambat" (kecepatan, mekanisme, pembersihan, lahan).',
+        explanation: 'Saringan pasir cepat: kecepatan ±5–10 m/jam, mekanisme fisik seluruh kedalaman, pembersihan backwash, lahan kecil (lebih ringkas untuk rumah tangga). Saringan pasir lambat: kecepatan ±0,1–0,4 m/jam, mekanisme fisik & biologis di permukaan, pembersihan pengerukan pasir atas, lahan luas.'
+      },
+      {
+        id: 49,
+        topic: 'ttg-fe-mn',
+        question: 'Sebuah unit TTG penyaringan Fe dan Mn rumah tangga yang telah beroperasi selama beberapa bulan menunjukkan penurunan debit aliran keluaran secara signifikan. Berdasarkan prosedur operasi dan pemeliharaan dalam materi, tindakan korektif yang tepat adalah...',
+        options: [
+          'Melakukan pencucian filter (backwash) dengan mengalirkan air dari bawah ke atas hingga air cucian jernih karena penurunan debit menandakan media filter mulai tersumbat flok',
+          'Menambahkan lapisan kerikil kasar di atas lapisan karbon aktif agar tekanan hidrostatis meningkat dan mendorong flok keluar bersama air bersih',
+          'Menghentikan proses aerasi dan sedimentasi sementara waktu agar air baku mengalir lebih deras melewati pori-pori pasir silika',
+          'Membuang air cucian filter yang keruh langsung ke dalam sumur gali sumber air baku agar siklus air tanah tetap terjaga'
+        ],
+        answerIndex: 0,
+        hint: 'Hubungkan poin 1 (Pengamatan rutin) dan poin 2 (Pencucian filter) pada slide "Operasi dan Pemeliharaan".',
+        explanation: 'Debit yang menurun menandakan filter mulai tersumbat; perawatannya dilakukan dengan pencucian filter (alirkan air dari bawah ke atas hingga air cucian jernih) serta membuang air cucian/lumpur jauh dari sumber air.'
+      },
+      {
+        id: 50,
+        topic: 'ttg-fe-mn',
+        question: 'Setelah melewati rangkaian aerasi, sedimentasi, dan filtrasi media pasir mangan serta karbon aktif, air olahan dialirkan ke bak penampung tertutup. Langkah terakhir yang wajib dilakukan sebelum air digunakan untuk menjamin keamanan mikrobiologis sesuai slide rancangan unit TTG dan pemantauan kualitas adalah...',
+        options: [
+          'Melakukan desinfeksi air olahan pada penampung tertutup agar memenuhi syarat bakteriologis E. coli 0 CFU/100 mL serta menguji ulang parameter Fe, Mn, pH, dan kekeruhan secara berkala',
+          'Membuka tutup wadah penampung agar sinar matahari menguapkan sisa oksigen terlarut dan mengendapkan kembali ion Fe²⁺ yang tersisa',
+          'Mengalirkan kembali air olahan melewati aerator tray kedua kali untuk menurunkan kadar E. coli hingga di bawah 100 CFU/100 mL',
+          'Mencampurkan air olahan dengan air baku sumur gali pada perbandingan 1:1 agar kadar TDS tetap berada di atas 300 mg/L'
+        ],
+        answerIndex: 0,
+        hint: 'Perhatikan tahap akhir "Penampung" pada diagram Rancangan Unit TTG Rumah Tangga dan poin pemantauan pada slide terakhir.',
+        explanation: 'Pada diagram Rancangan Unit TTG Rumah Tangga, tahap akhir di penampung tertutup adalah desinfeksi sebelum dipakai agar E. coli 0 CFU/100 mL, disertai uji berkala Fe (≤0,2 mg/L), Mn (≤0,1 mg/L), pH (6,5–8,5), dan kekeruhan (<3 NTU).'
+      }
+    ];
+    const LETTERS = ['A', 'B', 'C', 'D'];
+    let selectedLobbyTopic = 'all';
+    let activeQuestions = [];
+    let currentIndex = 0;
+    let userSelections = {};
+    let hintOpenMap = {};
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+    function shuffleQuestionOptions(q) {
+      const paired = q.options.map((text, idx) => ({
+        text,
+        isCorrect: idx === q.answerIndex
+      }));
+      const shuffled = shuffleArray(paired);
+      return {
+        ...q,
+        options: shuffled.map(item => item.text),
+        answerIndex: shuffled.findIndex(item => item.isCorrect)
+      };
+    }
+    function openEnvelope() {
+      const btn = document.getElementById('envelope-trigger');
+      const envView = document.getElementById('view-envelope');
+      const lobbyView = document.getElementById('view-lobby');
+      if (btn) btn.classList.add('envelope-opening');
+      setTimeout(() => {
+        envView.hidden = true;
+        lobbyView.hidden = false;
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }, 220);
+    }
+    function selectLobbyTopic(topicCode) {
+      selectedLobbyTopic = topicCode;
+      const allBtn = document.getElementById('btn-all-50');
+      const cards = document.querySelectorAll('[data-lobby-topic]');
+      if (topicCode === 'all') {
+        allBtn.className = 'inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm rounded-full font-label transition-colors duration-state-change ease-state-change';
+        cards.forEach(card => {
+          card.classList.remove('border-light-primary', 'bg-light-primary-container');
+          card.classList.add('border-light-outline-variant', 'bg-light-surface-container-lowest');
+        });
+        document.getElementById('lobby-count').textContent = '50 Pilihan Ganda';
+        document.getElementById('lobby-mode').textContent = 'Semua 50 Soal';
+        document.getElementById('lobby-selected-label').textContent = 'Paket Terpilih: Kerjakan Semua 50 Soal';
+      } else {
+        allBtn.className = 'inline-flex items-center gap-gutter-xs bg-light-primary-container text-light-on-primary-container border border-light-primary px-gutter-md py-gutter-sm rounded-full font-label transition-colors duration-state-change ease-state-change';
+        cards.forEach(card => {
+          const isMatch = card.getAttribute('data-lobby-topic') === topicCode;
+          card.classList.toggle('border-light-primary', isMatch);
+          card.classList.toggle('bg-light-primary-container', isMatch);
+          card.classList.toggle('border-light-outline-variant', !isMatch);
+          card.classList.toggle('bg-light-surface-container-lowest', !isMatch);
+        });
+        const count = QUESTION_BANK.filter(q => q.topic === topicCode).length;
+        const meta = TOPIC_META[topicCode];
+        document.getElementById('lobby-count').textContent = `${count} Pilihan Ganda`;
+        document.getElementById('lobby-mode').textContent = 'Fokus Per Topik';
+        document.getElementById('lobby-selected-label').textContent = `Paket Terpilih: ${meta.title} (${count} Soal)`;
+      }
+    }
+    function startQuiz(customList = null) {
+      let rawList = [];
+      if (Array.isArray(customList) && customList.length > 0) {
+        rawList = customList;
+      } else if (selectedLobbyTopic === 'all') {
+        rawList = [...QUESTION_BANK];
+      } else {
+        rawList = QUESTION_BANK.filter(q => q.topic === selectedLobbyTopic);
+      }
+      // Acak urutan soal sekaligus acak posisi pilihan A, B, C, D
+      activeQuestions = shuffleArray(rawList).map(shuffleQuestionOptions);
+      currentIndex = 0;
+      userSelections = {};
+      hintOpenMap = {};
+      populateJumpSelect();
+      showView('view-quiz');
+      renderQuestion();
+    }
+    function showView(viewId) {
+      ['view-envelope', 'view-lobby', 'view-quiz', 'view-result', 'view-notes'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.hidden = (id !== viewId);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    function openNotes() {
+      showView('view-notes');
+    }
+    function backToLobby() {
+      showView('view-lobby');
+    }
+    function populateJumpSelect() {
+      const sel = document.getElementById('quiz-jump-select');
+      sel.innerHTML = '';
+      activeQuestions.forEach((q, idx) => {
+        const opt = document.createElement('option');
+        opt.value = String(idx);
+        opt.textContent = `No. ${idx + 1} / ${activeQuestions.length}`;
+        sel.appendChild(opt);
+      });
+    }
+    function jumpToQuestion(idxStr) {
+      const idx = parseInt(idxStr, 10);
+      if (!Number.isNaN(idx) && idx >= 0 && idx < activeQuestions.length) {
+        currentIndex = idx;
+        renderQuestion();
+      }
+    }
+    function renderQuestion() {
+      const q = activeQuestions[currentIndex];
+      const total = activeQuestions.length;
+      const pct = Math.round(((currentIndex + 1) / total) * 100);
+      document.getElementById('quiz-progress-label').textContent = `Soal ${currentIndex + 1} dari ${total}`;
+      document.getElementById('quiz-topic-badge').textContent = TOPIC_META[q.topic].title;
+      document.getElementById('quiz-jump-select').value = String(currentIndex);
+      const wrap = document.getElementById('quiz-progress-wrap');
+      wrap.setAttribute('aria-valuemax', String(total));
+      wrap.setAttribute('aria-valuenow', String(currentIndex + 1));
+      document.getElementById('quiz-progress-fill').style.width = `${pct}%`;
+      document.getElementById('quiz-question-text').textContent = `${currentIndex + 1}. ${q.question}`;
+      // Hint state
+      const hintOpen = !!hintOpenMap[q.id];
+      document.getElementById('quiz-hint-text').textContent = q.hint;
+      document.getElementById('quiz-hint-box').hidden = !hintOpen;
+      document.getElementById('quiz-btn-hint-text').textContent = hintOpen ? 'Sembunyikan Petunjuk' : 'Lihat Petunjuk (Hint)';
+      // Options state: hitam polos sebelum dipilih, hijau/merah sesudah dipilih
+      const selectedVal = userSelections[q.id];
+      const hasAnswered = typeof selectedVal === 'number';
+      const optButtons = document.querySelectorAll('[data-quiz-opt]');
+      optButtons.forEach((btn, idx) => {
+        const letterEl = btn.querySelector('.opt-letter');
+        const bodyEl = btn.querySelector('.opt-body');
+        const iconEl = btn.querySelector('.opt-icon');
+        bodyEl.textContent = q.options[idx];
+        letterEl.textContent = LETTERS[idx];
+        btn.className = 'text-left border rounded-md p-gutter-md flex items-center gap-gutter-md transition-colors duration-state-change ease-state-change';
+        letterEl.className = 'opt-letter w-9 h-9 rounded-sm font-label text-label-lg flex items-center justify-center shrink-0';
+        bodyEl.className = 'opt-body flex-1 font-body text-body-lg';
+        iconEl.className = 'opt-icon material-symbols-outlined text-title-lg hidden';
+        if (!hasAnswered) {
+          btn.classList.remove('is-answered');
+          btn.classList.add('bg-light-surface-container-lowest', 'border-light-outline-variant', 'text-light-on-surface');
+          letterEl.classList.add('bg-light-surface-container-low', 'text-light-on-surface');
+          bodyEl.classList.add('text-light-on-surface');
+        } else {
+          btn.classList.add('is-answered');
+          if (idx === q.answerIndex) {
+            btn.classList.add('bg-success-surface', 'border-success-border');
+            letterEl.classList.add('bg-success-border', 'text-light-on-primary');
+            bodyEl.classList.add('font-semibold', 'text-success-text');
+            iconEl.textContent = 'check_circle';
+            iconEl.classList.remove('hidden');
+            iconEl.classList.add('text-success-text');
+          } else if (idx === selectedVal) {
+            btn.classList.add('bg-error-surface', 'border-error-border');
+            letterEl.classList.add('bg-error-border', 'text-light-on-error');
+            bodyEl.classList.add('font-semibold', 'text-error-text');
+            iconEl.textContent = 'cancel';
+            iconEl.classList.remove('hidden');
+            iconEl.classList.add('text-error-text');
+          } else {
+            btn.classList.add('bg-light-surface-container-low', 'border-light-outline-variant', 'opacity-75', 'text-light-on-surface');
+            letterEl.classList.add('bg-light-surface-container', 'text-light-on-surface-variant');
+            bodyEl.classList.add('text-light-on-surface');
+          }
+        }
+      });
+      // Explanation box
+      const expBox = document.getElementById('quiz-explanation-box');
+      const pill = document.getElementById('quiz-feedback-pill');
+      const expText = document.getElementById('quiz-explanation-text');
+      if (hasAnswered) {
+        const isCorrect = selectedVal === q.answerIndex;
+        expBox.hidden = false;
+        expText.textContent = q.explanation;
+        if (isCorrect) {
+          pill.textContent = 'Jawaban Benar';
+          pill.className = 'font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-success-surface text-success-text';
+        } else {
+          pill.textContent = `Kurang Tepat • Kunci: ${LETTERS[q.answerIndex]}`;
+          pill.className = 'font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-error-surface text-error-text';
+        }
+      } else if (selectedVal === 'skipped') {
+        expBox.hidden = false;
+        pill.textContent = `Dilewati • Kunci: ${LETTERS[q.answerIndex]}`;
+        pill.className = 'font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-hint-surface text-hint-text';
+        expText.textContent = q.explanation;
+      } else {
+        expBox.hidden = true;
+      }
+      // Navigation buttons
+      document.getElementById('quiz-btn-prev').disabled = currentIndex === 0;
+      const isLast = currentIndex === total - 1;
+      document.getElementById('quiz-btn-next-text').textContent = isLast ? 'Lihat Hasil' : 'Soal Berikutnya';
+    }
+    function toggleQuizHint() {
+      const q = activeQuestions[currentIndex];
+      hintOpenMap[q.id] = !hintOpenMap[q.id];
+      renderQuestion();
+    }
+    function selectQuizOption(optionIdx) {
+      const q = activeQuestions[currentIndex];
+      userSelections[q.id] = optionIdx;
+      renderQuestion();
+    }
+    function prevQuizQuestion() {
+      if (currentIndex > 0) {
+        currentIndex -= 1;
+        renderQuestion();
+      }
+    }
+    function skipQuizQuestion() {
+      const q = activeQuestions[currentIndex];
+      if (typeof userSelections[q.id] !== 'number') {
+        userSelections[q.id] = 'skipped';
+      }
+      if (currentIndex < activeQuestions.length - 1) {
+        currentIndex += 1;
+        renderQuestion();
+      } else {
+        showResultScreen();
+      }
+    }
+    function nextOrFinishQuiz() {
+      if (currentIndex < activeQuestions.length - 1) {
+        currentIndex += 1;
+        renderQuestion();
+      } else {
+        showResultScreen();
+      }
+    }
+    function showResultScreen() {
+      const total = activeQuestions.length;
+      let correctCount = 0;
+      const wrongQuestions = [];
+      activeQuestions.forEach(q => {
+        const sel = userSelections[q.id];
+        if (sel === q.answerIndex) {
+          correctCount += 1;
+        } else {
+          wrongQuestions.push(q);
+        }
+      });
+      const score = total > 0 ? Math.round((correctCount / total) * 100) : 0;
+      document.getElementById('result-score-big').textContent = `${score}/100`;
+      document.getElementById('result-correct-ratio').textContent = `${correctCount} dari ${total} Benar`;
+      const encEl = document.getElementById('result-encouragement');
+      if (score >= 75) {
+        encEl.textContent = 'DIH KOK PINTER';
+        encEl.className = 'font-handwritten text-handwritten-lg text-light-primary mt-gutter-xs';
+      } else {
+        encEl.textContent = 'AHAYYY BELAJAR LAGI DEK';
+        encEl.className = 'font-handwritten text-handwritten-lg text-hint-text mt-gutter-xs';
+      }
+      const retryWrongBtn = document.getElementById('btn-retry-wrong');
+      const retryWrongText = document.getElementById('btn-retry-wrong-text');
+      if (wrongQuestions.length === 0) {
+        retryWrongBtn.disabled = true;
+        retryWrongBtn.classList.add('opacity-50');
+        retryWrongText.textContent = 'Semua Soal Sudah Benar!';
+      } else {
+        retryWrongBtn.disabled = false;
+        retryWrongBtn.classList.remove('opacity-50');
+        retryWrongText.textContent = `Ulangi Hanya Soal yang Salah (${wrongQuestions.length})`;
+      }
+      // Breakdown per topik
+      const breakdownEl = document.getElementById('result-topic-breakdown');
+      breakdownEl.innerHTML = '';
+      Object.keys(TOPIC_META).forEach(code => {
+        const qsInTopic = activeQuestions.filter(q => q.topic === code);
+        if (qsInTopic.length === 0) return;
+        const okInTopic = qsInTopic.filter(q => userSelections[q.id] === q.answerIndex).length;
+        const pctTopic = Math.round((okInTopic / qsInTopic.length) * 100);
+        const item = document.createElement('div');
+        item.className = 'bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs';
+        item.innerHTML = `
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-md text-light-on-surface">${TOPIC_META[code].title}</span>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums">${okInTopic}/${qsInTopic.length} (${pctTopic}%)</span>
+          </div>
+          <div class="w-full h-2 bg-light-surface-container rounded-full overflow-hidden">
+            <div class="h-full bg-light-primary rounded-full" style="width: ${pctTopic}%;"></div>
+          </div>
+        `;
+        breakdownEl.appendChild(item);
+      });
+      // Review seluruh soal
+      const reviewEl = document.getElementById('result-review-list');
+      reviewEl.innerHTML = '';
+      activeQuestions.forEach((q, idx) => {
+        const sel = userSelections[q.id];
+        const isCorrect = sel === q.answerIndex;
+        const statusBadge = isCorrect
+          ? `<span class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-success-surface text-success-text">Benar</span>`
+          : (typeof sel === 'number'
+              ? `<span class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-error-surface text-error-text">Salah (${LETTERS[sel]})</span>`
+              : `<span class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-hint-surface text-hint-text">Dilewati</span>`);
+        const card = document.createElement('article');
+        card.className = 'border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs bg-light-surface-container-lowest';
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-md text-light-on-surface-variant">${TOPIC_META[q.topic].title}</span>
+            ${statusBadge}
+          </div>
+          <p class="font-title text-title-md text-light-on-surface">${idx + 1}. ${q.question}</p>
+          <p class="font-body text-body-md text-success-text font-semibold">Jawaban Benar (${LETTERS[q.answerIndex]}): ${q.options[q.answerIndex]}</p>
+          <p class="font-body text-body-md text-light-on-surface-variant">${q.explanation}</p>
+        `;
+        reviewEl.appendChild(card);
+      });
+      showView('view-result');
+    }
+    function retryAllQuestions() {
+      startQuiz([...activeQuestions]);
+    }
+    function retryWrongQuestions() {
+      const wrongList = activeQuestions.filter(q => userSelections[q.id] !== q.answerIndex);
+      if (wrongList.length > 0) {
+        startQuiz(wrongList);
+      }
+    }
+  </script>
+
+
+</body></html>
